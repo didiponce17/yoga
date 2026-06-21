@@ -1,0 +1,3811 @@
+{
+  "meta": {
+    "titulo": "Krama Yoga - Guia de Estudio",
+    "totalTemas": 42,
+    "eliminado": [
+      "Seccion 1.3 Bhagavad Gita y referencias relacionadas"
+    ],
+    "fuente": "MetodoKrama.pdf",
+    "idioma": "es"
+  },
+  "temas": [
+    {
+      "id": "1.1",
+      "chapter": 1,
+      "title": "¿Qué es el yoga?",
+      "ideaCentral": "Yoga es disciplina física, mental y espiritual que une el alma individual con lo divino.",
+      "explicacion": [
+        "Práctica de 3500 años que transforma cuerpo y mente simultáneamente.",
+        "Proviene de raíz sánscrita 'yuj' que significa unir o dirigir atención.",
+        "Brinda bienestar físico y mental manteniendo equilibrio entre alma y cuerpo.",
+        "Une los opuestos y descubre nuestra verdadera naturaleza espiritual.",
+        "Requiere salud del cuerpo, fuerza, control mental y conexión con lo divino."
+      ],
+      "claves": [
+        "Transformación integral: cuerpo, mente y espíritu unidos.",
+        "Práctica milenaria que evoluciona según época y cultura.",
+        "Percepción de que el 'yo' es espiritual, no material."
+      ],
+      "conceptos": [
+        {
+          "termino": "Yuj",
+          "definicion": "Raíz sánscrita que significa unir, adherir o dirigir la atención hacia uno mismo."
+        },
+        {
+          "termino": "Bienestar integral",
+          "definicion": "Equilibrio físico, mental y espiritual resultado de la práctica constante."
+        },
+        {
+          "termino": "Mente dispersa",
+          "definicion": "Estado incoherente de la mente que el yoga ordena hacia reflexión clara."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Comienza por fortalecer y sanar el cuerpo con asanas.",
+          "Progresa luego hacia el control de los nervios y energía.",
+          "Cultiva la meditación y concentración mental.",
+          "Integra cuerpo y mente como templo del espíritu."
+        ],
+        "comoSeUsa": "En clase, yoga te conecta con tu naturaleza divina. Cada postura y respiración alinean tu ser con tu verdadera esencia espiritual."
+      },
+      "erroresComunes": [
+        "Creer que yoga es solo ejercicio físico para flexibilidad.",
+        "Separar cuerpo y mente en lugar de verlos como unidad.",
+        "Descuidar el aspecto espiritual focalizándose solo en posturas."
+      ],
+      "ayudaMemoria": "Yoga es como construir un templo: cimiento físico sólido, estructura mental clara, y espíritu divino en su corazón.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿De qué palabra sánscrita proviene el término yoga?",
+          "opciones": [
+            "Yuj",
+            "Asana",
+            "Shakti",
+            "Prana"
+          ],
+          "correcta": 0,
+          "explicacion": "La raíz sánscrita 'yuj' significa unir, adherir o dirigir la atención hacia uno mismo."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "El yoga es una práctica que considera el cuerpo como inferior y la mente como superior.",
+          "correcta": false,
+          "explicacion": "El yoga ve cuerpo y mente como una unidad inseparable, ambos formas de manifestación divina."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son los tres componentes principales que el yoga busca transformar?",
+          "respuesta": "Cuerpo, mente y espíritu (o: físico, mental y espiritual).",
+          "explicacion": "El yoga es una disciplina integral que trabaja estos tres niveles simultáneamente para lograr bienestar total."
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "chapter": 1,
+      "title": "Historia del yoga",
+      "ideaCentral": "Yoga evoluciona durante 3500 años adaptándose a culturas, conservando esencia de liberación.",
+      "explicacion": [
+        "Originario hace 3500 años en India, ha comprobado ofrecer mejor salud y flexibilidad.",
+        "Ha evolucionado significativamente, influido por artes marciales, gimnasia británica.",
+        "Concepto central es unión de opuestos: masculino-femenino, exterior-interior.",
+        "Significado original 'unión o disciplina', expandido a meditación, cantos, rituales.",
+        "Lo invariable: búsqueda de verdadera naturaleza, liberación y conexión divina."
+      ],
+      "claves": [
+        "Práctica milenaria que constantemente se reinventa.",
+        "Conserva principios éticos: compasión, no violencia, devoción.",
+        "Reconoce interdependencia entre mundo exterior y cuerpo interno."
+      ],
+      "conceptos": [
+        {
+          "termino": "Asana",
+          "definicion": "Originalmente la estera donde yogui se sentaba; ahora significa postura yoga."
+        },
+        {
+          "termino": "Evolución constante",
+          "definicion": "Yoga se adapta a su época y cultura mientras mantiene esencia espiritual."
+        },
+        {
+          "termino": "Principios invariables",
+          "definicion": "Conceptos eternos del yoga: unión de opuestos, liberación y descubrimiento de verdadera naturaleza."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Comprende que yoga moderno es síntesis de antiguo y contemporáneo.",
+          "Respeta la tradición pero adapta práctica a tu tiempo.",
+          "Busca en yoga no solo beneficios físicos sino liberación espiritual.",
+          "Cultiva virtudes eternas: compasión, no violencia, devoción."
+        ],
+        "comoSeUsa": "Tu práctica hoy es parte de una cadena de 3500 años. Honra la tradición mientras traes yoga a tu vida moderna."
+      },
+      "erroresComunes": [
+        "Pensar que solo el yoga antiguo es auténtico; ignorar evolución beneficiosa.",
+        "Ver yoga moderno como desviación; no reconocer adaptación necesaria.",
+        "Enfocarse solo en cambios externos olvidando esencia de liberación."
+      ],
+      "ayudaMemoria": "Yoga es río antiguo que fluye hacia el presente: misma fuente, nuevos afluentes.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Aproximadamente cuántos años de antigüedad tiene la práctica del yoga?",
+          "opciones": [
+            "1000 años",
+            "2000 años",
+            "3500 años",
+            "5000 años"
+          ],
+          "correcta": 2,
+          "explicacion": "El yoga tiene una historia de aproximadamente 3500 años de antigüedad."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "El yoga actual es idéntico al yoga de hace 3500 años.",
+          "correcta": false,
+          "explicacion": "El yoga ha evolucionado considerablemente, influenciado por artes marciales, gimnasia y culturas, pero conserva sus principios esenciales."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Qué cuatro conceptos inherentes al yoga han permanecido invariables desde sus orígenes?",
+          "respuesta": "Unión de opuestos, efecto del mundo exterior en cuerpo, descubrimiento de verdadera naturaleza, liberación.",
+          "explicacion": "Estos principios fundamentales conectan el yoga antiguo con el moderno, formando su esencia permanente."
+        }
+      ]
+    },
+    {
+      "id": "1.2.1",
+      "chapter": 1,
+      "title": "Yoga preclásico",
+      "ideaCentral": "Upanishads revelan liberación interior a través de seis vías: respiración, sentidos, meditación.",
+      "explicacion": [
+        "Upanishads (800-500 a.C.) son sagradas revelaciones hindúes sobre liberación del sufrimiento.",
+        "Enfatizaban Karma Yoga (acción correcta) y Jnana Yoga (conocimiento intenso).",
+        "Sacrificio transformado de externo (animales) a interno (ego y deseo).",
+        "Establecen doctrinas clave: Atma igual esencia universal, karma y renacimiento.",
+        "Introducen método de seis vías: pranayama, pratyahara, dharana, dhyana, tarka, samadhi."
+      ],
+      "claves": [
+        "Transformación del sacrificio: de cosechas/animales hacia el ser y egoísmo.",
+        "Doctrina del karma: nuestras acciones determinan cómo renacemos.",
+        "Seis vías prácticamente estructuran la disciplina espiritual preclásica."
+      ],
+      "conceptos": [
+        {
+          "termino": "Atma",
+          "definicion": "Verdadero ser igual a la esencia del universo; lo que occidente llama alma."
+        },
+        {
+          "termino": "Karma",
+          "definicion": "Doctrina que nuestras acciones determinan nuestra forma de renacimiento futuro."
+        },
+        {
+          "termino": "Sannyasa",
+          "definicion": "Renuncia a acciones inspiradas por deseo y pasión para revertir mal karma."
+        },
+        {
+          "termino": "OM",
+          "definicion": "Palabra primordial cuya vibración otorga poder espiritual y creativo."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Practica Pranayama (respiración controlada) para dominar energía vital.",
+          "Cultiva Pratyahara (control de sentidos) alejándote de distracciones.",
+          "Desarrolla Dharana (concentración) enfocando mente en un punto.",
+          "Progresa a Dhyana (meditación) y Samadhi (absorción final).",
+          "Chanta OM para conectar con vibración primordial del universo."
+        ],
+        "comoSeUsa": "Las seis vías del yoga preclásico son escaleras hacia liberación. Cada paso requiere dominio antes de pasar al siguiente."
+      },
+      "erroresComunes": [
+        "Intentar Samadhi sin antes dominar respiración y control de sentidos.",
+        "Ignorar el valor del OM como herramienta de transformación.",
+        "Creer que conocimiento intelectual reemplaza la experiencia vivida."
+      ],
+      "ayudaMemoria": "PPDD-TS: Prana, Pratyahara, Dharana, Dhyana, Tarka, Samadhi—escalera hacia lo divino.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate en posición cómoda; inhala profundamente por nariz 4 counts.",
+          "Retén el aire 4 counts mientras visualizas OM.",
+          "Exhala lentamente 4 counts soltando ego y deseo.",
+          "Repite 5 ciclos completos.",
+          "Siéntate en silencio 1 minuto observando los efectos internos."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es la principal diferencia entre yoga preclásico y sacrificio ritual anterior?",
+          "opciones": [
+            "Uso de más posturas",
+            "De sacrificio animal a renuncia del ego",
+            "Mayor cantidad de meditación",
+            "Inclusión de música devocional"
+          ],
+          "correcta": 1,
+          "explicacion": "El yoga preclásico transforma el sacrificio externo (animales y cosechas) en sacrificio interno del ego y egoísmo."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Según el yoga preclásico, es posible revertir los efectos del mal karma mediante prácticas espirituales específicas.",
+          "correcta": true,
+          "explicacion": "Las Upanishads enseñan que meditación, renunciación al deseo (sannyasa) y prácticas espirituales pueden revertir mal karma."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuál es el orden progresivo de las seis vías del yoga preclásico, y por qué importa ese orden?",
+          "respuesta": "Pranayama, Pratyahara, Dharana, Dhyana, Tarka, Samadhi. El orden es importante porque cada paso prepara la mente y energía para el siguiente.",
+          "explicacion": "Comenzar por respiración (prana) controla la energía; sentidos controlados (pratyahara) permiten concentración (dharana); concentración profunda lleva a meditación (dhyana) y absorción final (samadhi)."
+        }
+      ]
+    },
+    {
+      "id": "1.4",
+      "chapter": 1,
+      "title": "Metafísica tántrica",
+      "ideaCentral": "Tantra busca reintegración en conciencia pura mediante inversión del camino manifestación divina.",
+      "explicacion": [
+        "Tantra significa 'tejido'—la esencia y estructura de toda existencia.",
+        "Existen dos senderos: mano derecha (Dakshina) e izquierda (Vama marga).",
+        "Objetivo: retornar consciencia individual a pura conciencia primordial de Shiva.",
+        "Shakti es vehículo mediante el cual consciencia individual se une con divinidad.",
+        "Universo es simultáneamente realidad absoluta espiritual y relativa física."
+      ],
+      "claves": [
+        "Shakti (energía) es medio de unión entre yo individual y lo divino.",
+        "Viaje de retorno es inversión del sendero de manifestación.",
+        "Despertar es estado de 'súper consciencia' o realización total."
+      ],
+      "conceptos": [
+        {
+          "termino": "Tantra",
+          "definicion": "Doctrina que ve tejedura de universo como manifestación divina completa."
+        },
+        {
+          "termino": "Shakti",
+          "definicion": "Energía divina que actúa como vehículo para que consciencia individual alcance divinidad."
+        },
+        {
+          "termino": "Despertar",
+          "definicion": "Estado de súper consciencia alcanzado al reintegrar consciencia en fuente divina pura."
+        },
+        {
+          "termino": "Krama",
+          "definicion": "Visión integral donde cada parte de persona es vista como igualmente divina."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Reconoce que cuerpo y mente son manifestaciones divinas, no inferiores.",
+          "Trabaja con Shakti (energía) como herramienta de transformación espiritual.",
+          "Cultiva visión integral donde lo físico y lo espiritual son inseparables.",
+          "Integra práctica devocional que honra lo divino en todas partes."
+        ],
+        "comoSeUsa": "En tantra, tu cuerpo no es obstáculo sino vehículo sagrado para despertar divino."
+      },
+      "erroresComunes": [
+        "Ver tantra como separado de la práctica diaria de yoga.",
+        "Creer que lo físico es inferior y debe ser negado.",
+        "Ignorar a Shakti como protagonista de transformación espiritual."
+      ],
+      "ayudaMemoria": "Tantra: teje el universo como templo divino donde cada hilo brilla con luz de Shakti.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué significa la palabra sánscrita 'tantra'?",
+          "opciones": [
+            "Meditación",
+            "Tejido o estructura",
+            "Energía divina",
+            "Postura de yoga"
+          ],
+          "correcta": 1,
+          "explicacion": "Tantra significa 'tejido', reflejando cómo la doctrina ve la estructura y esencia de toda existencia."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "En la metafísica tántrica, el cuerpo es un obstáculo que debe ser negado para alcanzar la divinidad.",
+          "correcta": false,
+          "explicacion": "La metafísica tántrica ve el cuerpo como manifestación divina que actúa como vehículo para despertar espiritual."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuál es el rol de Shakti en la metafísica tántrica y cómo se relaciona con la consciencia individual?",
+          "respuesta": "Shakti es la energía divina que actúa como vehículo mediante el cual la consciencia individual se une con la consciencia pura o divinidad.",
+          "explicacion": "Sin Shakti como intermediaria, no hay posibilidad de que la consciencia individual alcance la realización de su naturaleza divina."
+        }
+      ]
+    },
+    {
+      "id": "1.5",
+      "chapter": 1,
+      "title": "Filosofía tántrica y Shiva Shakti",
+      "ideaCentral": "Alineación del flujo divino con experiencia física permite manifestación de naturaleza esencial.",
+      "explicacion": [
+        "Filosofía busca liberación alineando flujo divino con lo físico.",
+        "Todo universo es conciencia suprema vibrando con dicha del orden supremo.",
+        "Intención es participar en flujo divino que es nuestra verdadera naturaleza.",
+        "Colaboración con lo Supremo, no dominio; sentimiento interno devocional.",
+        "Cuerpo físico es increíble manifestación de yo espiritual, vehículo de éxtasis."
+      ],
+      "claves": [
+        "Conciencia Suprema es todo: tangible e intangible, masculino y femenino.",
+        "Cuerpo posee 'diseño óptimo' como versión energética de sí mismo.",
+        "Práctica devocional interna, no fuerza externa ni control mental."
+      ],
+      "conceptos": [
+        {
+          "termino": "Conciencia Suprema",
+          "definicion": "Realidad absoluta que es simultáneamente todo lo manifiesto y lo no manifiesto."
+        },
+        {
+          "termino": "Diseño óptimo",
+          "definicion": "Versión energética del cuerpo que representa alineamiento ideal y estado perfecto."
+        },
+        {
+          "termino": "Colaboración divina",
+          "definicion": "Actitud de trabajar con lo Supremo desde sentimiento interno devocional, no de control externo."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Cultiva sentimiento interno creativo y devocional en cada práctica.",
+          "Alinea tu flujo de energía con lo divino en respiración y movimiento.",
+          "Honra cuerpo como templo espiritual, no como máquina a dominar.",
+          "Contribuye con tu luz personal a belleza del mundo.",
+          "Practica colaboración divina en lugar de control mental."
+        ],
+        "comoSeUsa": "En clase, cada respiración y postura son oración devocional. Alinéate con lo divino con corazón abierto."
+      },
+      "erroresComunes": [
+        "Intentar controlar el cuerpo por fuerza bruta en lugar de colaboración.",
+        "Ignorar el aspecto devocional y emocional de la práctica.",
+        "Desconectar energía física de la intención espiritual."
+      ],
+      "ayudaMemoria": "Shiva-Shakti: él es la conciencia silenciosa, ella es la energía danzante—juntos crean todo.",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "Coloca mano en corazón; siente la presencia de conciencia divina.",
+          "Respira profundamente diciendo internamente 'colaboro contigo, lo Supremo'.",
+          "Visualiza tu flujo de energía alineándose con flujo universal.",
+          "Abre el corazón como ofrenda a la divinidad en ti."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es el objetivo principal de la filosofía tántrica?",
+          "opciones": [
+            "Alcanzar fuerza física",
+            "Liberación mediante alineación con flujo divino",
+            "Control mental absoluto",
+            "Evitar el sufrimiento corporal"
+          ],
+          "correcta": 1,
+          "explicacion": "La filosofía tántrica busca la liberación mediante la alineación del flujo divino con la experiencia física."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Según la filosofía tántrica, el cuerpo debe ser dominado y controlado por la fuerza mental.",
+          "correcta": false,
+          "explicacion": "La filosofía tántrica enfatiza la colaboración devocional interna, no el dominio o control fuerza."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo define la filosofía tántrica la relación entre la Conciencia Suprema y el cuerpo físico?",
+          "respuesta": "El cuerpo físico es una manifestación increíble de yo espiritual; ambos representan lo divino y sirven como vehículos para experimentar el éxtasis.",
+          "explicacion": "Esta visión contrasta con filosofías que ven el cuerpo como algo inferior. El tantrismo sagrada todas las formas de manifestación divina."
+        }
+      ]
+    },
+    {
+      "id": "1.6",
+      "chapter": 1,
+      "title": "Visión general de los Yoga Sutras",
+      "ideaCentral": "Yoga Sutras de Patanjali codifican 196 aforismos que estructuran práctica hacia unión.",
+      "explicacion": [
+        "Yoga Sutras son 196 aforismos (sutras) compilados por Patanjali siglo II d.C.",
+        "Primer tratado sistematizado que codifica tradición oral milenaria.",
+        "Tienen enorme influencia en creencias y prácticas del yoga clásico.",
+        "Ofrecen interpretación tanto clásica como tántrica (Shiva-Shakti).",
+        "Fundamentan camino hacia detener fluctuaciones mentales y alcanzar unión corazón."
+      ],
+      "claves": [
+        "Patanjali sistematizó conocimiento oral en aforismos memorables.",
+        "Clásico: yoga detiene fluctuaciones mentales.",
+        "Tántrico: yoga canaliza vibraciones hacia flujo de Shakti corazón."
+      ],
+      "conceptos": [
+        {
+          "termino": "Yoga Sutra 1.2 (Chittavritti Nirodhaha)",
+          "definicion": "Yoga es detener las fluctuaciones de la mente (clásico) o canalizar vibraciones hacia corazón (tántrico)."
+        },
+        {
+          "termino": "Yoga Sutra 1.12 (Abhyasa Vairagyabhyam)",
+          "definicion": "Detener fluctuaciones se logra a través de práctica consistente y libertad del apego."
+        },
+        {
+          "termino": "Yoga Sutra 1.20 (Shraddha Virya Smriti)",
+          "definicion": "Absorción total precedida por fe, valentía, memoria, concentración y sabiduría."
+        },
+        {
+          "termino": "Yoga Sutra 1.33 (Maitri Karuna)",
+          "definicion": "Mente tranquila mediante amistad con felices, compasión a quienes sufren, celebración virtuosos."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Memoriza al menos 3 sutras clave y contempla su significado diariamente.",
+          "Aplica la fórmula de detener fluctuaciones: práctica consistente + desapego.",
+          "Cultiva fe, valentía, memoria y concentración como pilares de práctica.",
+          "Desarrolla actitudes tántrica de amabilidad hacia alineados con divino."
+        ],
+        "comoSeUsa": "Los Yoga Sutras son brújula. Cada aforismo guía tu práctica hacia liberación y unión."
+      },
+      "erroresComunes": [
+        "Memorizar sutras sin contemplar profundidad de su significado.",
+        "Creer que solo interpretación clásica es válida; ignorar tántrica.",
+        "Olvidar que sutras requieren práctica, no solo estudio intelectual."
+      ],
+      "ayudaMemoria": "Yoga Sutras: 196 pasos hacia la cima, cada aforismo es piedra del camino hacia unión.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos aforismos contienen los Yoga Sutras de Patanjali?",
+          "opciones": [
+            "100 sutras",
+            "150 sutras",
+            "196 sutras",
+            "250 sutras"
+          ],
+          "correcta": 2,
+          "explicacion": "Los Yoga Sutras contienen exactamente 196 aforismos que codifican la tradición oral del yoga."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Según el Yoga Sutra 1.2, tanto la interpretación clásica como la tántrica son válidas.",
+          "correcta": true,
+          "explicacion": "El sutra tiene interpretación clásica (detener fluctuaciones) e interpretación Shiva-Shakti tántrica (canalizar vibraciones al corazón)."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son los cinco elementos que, según el Yoga Sutra 1.20, preceden la absorción total?",
+          "respuesta": "Fe, valentía, memoria, concentración y sabiduría.",
+          "explicacion": "Estos cinco elementos forman el fundamento progresivo necesario para alcanzar Samadhi o absorción total en la práctica."
+        }
+      ]
+    },
+    {
+      "id": "1.7",
+      "chapter": 1,
+      "title": "Cosmología tántrica",
+      "ideaCentral": "Universo se estructura en 36 tattvas (niveles) donde todo es conciencia suprema manifiesta.",
+      "explicacion": [
+        "Desde visión tántrica, universo entero es esencialmente conciencia suprema.",
+        "Se organiza en 36 niveles principales de existencia llamados tattvas.",
+        "Incluyen 5 tattvas absolutas, 6 psíquicas y 25 relativas del mundo físico.",
+        "Los 25 tattvas físicos provienen del sistema filosófico Samkhya.",
+        "Seis sistemas filosóficos (Shaddarshanas) convergen en brahman y atman."
+      ],
+      "claves": [
+        "36 tattvas: niveles organizados de manifestación divina completa.",
+        "Los seis sistemas filosóficos fluyen de Vedas pero en direcciones diferentes.",
+        "Todo en universo—físico y espiritual—es tejido de conciencia única."
+      ],
+      "conceptos": [
+        {
+          "termino": "Tattva",
+          "definicion": "Nivel o categoría de existencia; la realidad organizada en 36 grados."
+        },
+        {
+          "termino": "Samkhya",
+          "definicion": "Sistema filosófico que delinea los 25 tattvas del mundo físico relativo."
+        },
+        {
+          "termino": "Shaddarshanas",
+          "definicion": "Seis sistemas filosóficos que brotan de Vedas: Nyaya, Vaisheshika, Samkhya, Yoga, Vedanta, Mimamsa."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Comprende que cada nivel de tattva corresponde a nivel de conciencia.",
+          "Reconoce que tu cuerpo y mente reflejan los 36 tattvas.",
+          "Estudia los seis sistemas filosóficos para perspectiva amplia.",
+          "Integra comprensión cosmológica en tu práctica meditativa."
+        ],
+        "comoSeUsa": "Cada postura coloca tu cuerpo en alineación con los tattvas cósmicos."
+      },
+      "erroresComunes": [
+        "Ignorar complejidad de 36 tattvas; simplificar excesivamente la cosmología.",
+        "Creer que solo un sistema filosófico es correcto.",
+        "Separar cosmología de práctica diaria de yoga."
+      ],
+      "ayudaMemoria": "36 tattvas: escalera de conciencia desde tierra hasta cielo, todo tejido por divinidad.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿En cuántos niveles principales se organiza el universo según la cosmología tántrica?",
+          "opciones": [
+            "25 tattvas",
+            "30 tattvas",
+            "36 tattvas",
+            "42 tattvas"
+          ],
+          "correcta": 2,
+          "explicacion": "La cosmología tántrica organiza el universo en 36 tattvas (niveles de existencia)."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Los 25 tattvas del mundo físico fueron originalmente delineados por el sistema filosófico Vedanta.",
+          "correcta": false,
+          "explicacion": "Los 25 tattvas del mundo físico fueron primero delineados por el sistema Samkhya."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son las tres categorías de tattvas en la cosmología tántrica y cuántos hay en cada una?",
+          "respuesta": "5 tattvas absolutas, 6 tattvas psíquicas, 25 tattvas del mundo relativo (físico).",
+          "explicacion": "Esta división refleja cómo la cosmología tántrica estructura toda la realidad desde lo más puro hasta lo más denso."
+        }
+      ]
+    },
+    {
+      "id": "1.7.1",
+      "chapter": 1,
+      "title": "Atributos esenciales de lo absoluto",
+      "ideaCentral": "Lo Absoluto vibra con seis atributos esenciales donde Shiva-Shakti actúan como polos.",
+      "explicacion": [
+        "Lo Absoluto posee seis atributos primordiales: Chit, Ananda, Shri, Svatantrya, Purnatva, Spanda.",
+        "Prakasha-Vimarsha: luz de conciencia y su reflexión dinámica en lo divino.",
+        "Cinco aspectos clave: Chit, Ananda, Iccha, Jnana, Kriya.",
+        "Chit es conciencia suprema; Ananda es poder creativo de dicha.",
+        "Iccha es voluntad divina; Jnana es omnisciencia; Kriya es omnipotencia."
+      ],
+      "claves": [
+        "Seis atributos describen la naturaleza completa de lo Absoluto.",
+        "Prakasha y Vimarsha son manifestación dual de autoconciencia suprema.",
+        "Cinco tattvás absolutas son fuerzas creativas fundamentales del universo."
+      ],
+      "conceptos": [
+        {
+          "termino": "Chit",
+          "definicion": "Conciencia suprema y autoconciencia; el conocedor eterno."
+        },
+        {
+          "termino": "Ananda",
+          "definicion": "Dicha del poder creativo; omnipresencia y libertad sin ataduras."
+        },
+        {
+          "termino": "Prakasha",
+          "definicion": "Luz de la conciencia; la auto luminosidad de lo divino."
+        },
+        {
+          "termino": "Vimarsha",
+          "definicion": "Conciencia dinámica y poder auto reflejo; el espejo que refleja la propia luz."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Medita en Chit (conciencia) como tu verdadera naturaleza más profunda.",
+          "Cultiva Ananda (dicha) a través de práctica devocional y celebración.",
+          "Desarrolla Iccha (voluntad divina) aliándote con intención suprema.",
+          "Expande Jnana (conocimiento) estudiando textos sagrados.",
+          "Activa Kriya (acción divina) en cada movimiento consciente."
+        ],
+        "comoSeUsa": "Los cinco atributos son fuerzas a despertar en ti. Cada chakra corresponde a uno de estos tattvas."
+      },
+      "erroresComunes": [
+        "Confundir poder creativo humano con Kriya divina.",
+        "Ignorar la importancia de Prakasha y Vimarsha en realización espiritual.",
+        "Ver atributos como conceptos abstractos desconectados de vida diaria."
+      ],
+      "ayudaMemoria": "CAISY: Chit, Ananda, Iccha, Shakti, Jnana—cinco fuerzas despiertan en lo Absoluto.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es el atributo de lo Absoluto que representa la dicha del poder creativo?",
+          "opciones": [
+            "Chit",
+            "Ananda",
+            "Iccha",
+            "Spanda"
+          ],
+          "correcta": 1,
+          "explicacion": "Ananda es la dicha del poder creativo, la omnipresencia y libertad sin ataduras de lo Absoluto."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Prakasha y Vimarsha son dos atributos separados e independientes de lo Absoluto.",
+          "correcta": false,
+          "explicacion": "Prakasha y Vimarsha son subatributos de Shiva-Shakti que forman una unidad; son reflexión de la pulsación de la suprema autoconciencia."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son los cinco aspectos clave de Lo Absoluto y qué representa cada uno?",
+          "respuesta": "Chit (conciencia), Ananda (poder creativo), Iccha (voluntad divina), Jnana (omnisciencia), Kriya (omnipotencia).",
+          "explicacion": "Estos cinco tattvas constituyen las fuerzas fundamentales mediante las cuales lo Absoluto se manifiesta y crea la realidad."
+        }
+      ]
+    },
+    {
+      "id": "1.7.2",
+      "chapter": 1,
+      "title": "Ciclos de la naturaleza",
+      "ideaCentral": "AUM cicla creación-mantenimiento-disolución en danza cósmica de Shiva Nataraja.",
+      "explicacion": [
+        "AUM (OM) es sonido primordial compuesto por tres sonidos más cuarto silencio.",
+        "Tres sonidos representan creación, mantenimiento y disolución del universo.",
+        "Desde silencio surge sonido creación; a silencio retorna.",
+        "Shakti organiza formas de luz divina desde oscuridad (Saraswati).",
+        "Ciclo manifiesto sube en sofisticación (Lakshmi) y baja a disolución (Kali)."
+      ],
+      "claves": [
+        "AUM es estructura sonora que contiene todos los ciclos cósmicos.",
+        "Tres diosas representan fases: Saraswati (creación), Lakshmi (mantenimiento), Kali (disolución).",
+        "Silencio supremo es matriz donde todo emerge y retorna."
+      ],
+      "conceptos": [
+        {
+          "termino": "Saraswati",
+          "definicion": "Diosa que organiza formas divinas desde oscuridad hacia luz en acto creativo."
+        },
+        {
+          "termino": "Lakshmi",
+          "definicion": "Energía de mantenimiento que evoluciona hacia formas refinadas y sofisticadas."
+        },
+        {
+          "termino": "Kali",
+          "definicion": "Fuerza de disolución que retorna formas refinadas al caos primordial energético."
+        },
+        {
+          "termino": "Ananda Tandava",
+          "definicion": "Danza cósmica de dicha de Shiva (Nataraja) que genera todos los ciclos."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Chanta AUM consciente de creación, mantenimiento y disolución en cada sílaba.",
+          "Comprende tu vida como microcosmos del ciclo universal.",
+          "Honra las tres fases: inicio (creación), desarrollo (mantenimiento), transformación (disolución).",
+          "Visualiza la danza de Shiva Nataraja en tu corazón."
+        ],
+        "comoSeUsa": "Cada respiración es AUM; cada inhalación crea, exhala mantiene y suelta disolución."
+      },
+      "erroresComunes": [
+        "Ver disolución como final negativo en lugar de transformación necesaria.",
+        "Ignorar silencio supremo como base de todos los sonidos.",
+        "Practicar AUM mecánicamente sin contemplar ciclos cósmicos."
+      ],
+      "ayudaMemoria": "AUM: A crea, U mantiene, M disuelve; silencio = eternidad donde todo retorna.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Inhala mientras visualizas creación (Saraswati en rojo).",
+          "Mantén diciendo 'A', contempla formas manifestándose.",
+          "Exhala lentamente diciendo 'U', visualiza mantenimiento (Lakshmi en dorado).",
+          "Diciendo 'M', observa disolución (Kali en negro) retornando a silencio.",
+          "Siéntate en silencio supremo 1 minuto."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿De cuántos sonidos se compone AUM, el sonido primordial del universo?",
+          "opciones": [
+            "Dos sonidos",
+            "Tres sonidos",
+            "Cuatro (tres sonidos más silencio)",
+            "Cinco sonidos"
+          ],
+          "correcta": 2,
+          "explicacion": "AUM se compone de tres sonidos (A, U, M) que representan creación, mantenimiento y disolución, rodeados por el cuarto aspecto: el silencio supremo."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "La disolución en el ciclo de la naturaleza es un evento negativo o destructivo.",
+          "correcta": false,
+          "explicacion": "La disolución es parte natural del ciclo cósmico donde formas refinadas retornan al mar caótico energético para ser recreadas."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuál es la relación entre los tres dioses/diosas (Saraswati, Lakshmi, Kali) y los ciclos de AUM?",
+          "respuesta": "Saraswati representa creación (A), Lakshmi representa mantenimiento (U), Kali representa disolución (M).",
+          "explicacion": "Cada diosa encarna una fase del ciclo cósmico expresado en el sonido AUM, formando la danza eterna de Shiva Nataraja."
+        }
+      ]
+    },
+    {
+      "id": "1.7.3",
+      "chapter": 1,
+      "title": "Cinco actos divinos de Shiva",
+      "ideaCentral": "Nataraja simboliza cinco actos divinos cósmicos: creación, sostenimiento, disolución, ocultamiento, gracia.",
+      "explicacion": [
+        "Shiva Nataraja (Señor de la danza) es símbolo de divinidad en movimiento.",
+        "Círculo de llamas representa conciencia cósmica y fuente de movimiento.",
+        "Pedestal loto simboliza manifestación; universo nace desde corazón de cada persona.",
+        "Tambor (damaru) en mano derecha alta: vibración de creación (OM).",
+        "Mano derecha abajo: gesto Abhaya, protección sin temor y preservación."
+      ],
+      "claves": [
+        "Cinco actos divinos ocurren simultáneamente en el corazón de cada ser.",
+        "Shiva baila sobre demonio (apasmara) representando conquista de ignorancia.",
+        "Creador e criatura son inseparables en danza divina."
+      ],
+      "conceptos": [
+        {
+          "termino": "Nataraja",
+          "definicion": "Shiva como bailarín cósmico; en la danza, creador y creación son inseparables."
+        },
+        {
+          "termino": "Damaru",
+          "definicion": "Tambor en mano de Nataraja que representa las vibraciones de creación (OM)."
+        },
+        {
+          "termino": "Abhaya",
+          "definicion": "Gesto de 'sin miedo' que representa protección divina y preservación."
+        },
+        {
+          "termino": "Apasmara",
+          "definicion": "Demonio sobre el cual Shiva danza, representa ignorancia humana que debe ser superada."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Medita en los cinco actos de Shiva ocurriendo en tu corazón.",
+          "Reconoce ignorancia en ti (apasmara) que la danza divina conquista.",
+          "Cultiva actitud de Abhaya (sin miedo) a través de confianza en protección divina.",
+          "Visualiza el círculo de llamas de conciencia rodeándote.",
+          "Celebra la danza cósmica en cada momento de tu vida."
+        ],
+        "comoSeUsa": "Eres el pedestal de loto; en tu corazón danza Shiva creando y transformando todo."
+      },
+      "erroresComunes": [
+        "Ver Nataraja como destructora solo; ignorar actos de creación y preservación.",
+        "Perder la conexión con los cinco actos en meditación abstracta.",
+        "No honrar la simultaneidad de creación, sostenimiento y disolución."
+      ],
+      "ayudaMemoria": "Nataraja baila: crea (tambor), sostiene (mano protectora), disuelve (fuego), oculta (trompa), concede gracia.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué representa el tambor (damaru) en la mano derecha elevada de Nataraja?",
+          "opciones": [
+            "Protección",
+            "Vibraciones de creación (OM)",
+            "Destrucción",
+            "Conocimiento"
+          ],
+          "correcta": 1,
+          "explicacion": "El tambor (damaru) representa las vibraciones de la creación (OM) y toca la música que acompaña la danza de Shiva."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "El gesto Abhaya de Nataraja significa conqueror y dominio sobre otros.",
+          "correcta": false,
+          "explicacion": "Abhaya significa 'sin miedo' y es gesto de bendición, protección y preservación, no de dominio."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son los cinco actos divinos de Shiva Nataraja y en qué orden se ejecutan en la danza cósmica?",
+          "respuesta": "Creación, sostenimiento, disolución, ocultamiento y concesión de gracia; ocurren simultáneamente en la danza.",
+          "explicacion": "Aunque se enumeran en orden, los cinco actos ocurren simultáneamente, reflejando cómo el universo es continuamente creado, mantenido, disuelto, ocultado y renovado por gracia divina."
+        }
+      ]
+    },
+    {
+      "id": "1.7.4",
+      "chapter": 1,
+      "title": "Tres malas",
+      "ideaCentral": "Tres malas son capas de impureza que ocultan Shakti divina, generando sentimientos de carencia.",
+      "explicacion": [
+        "Mala significa polvo o suciedad; capa en espejo del corazón que oscurece luz.",
+        "Tres malas surgen por ocultamiento de tres Shaktis divinas.",
+        "Anava mala genera sentimiento de incompletud, falta, indignidad.",
+        "Mayiya mala crea percepción de separación e identidad sin unidad.",
+        "Karma mala produce sentimiento 'hacedor' y ansiedad de falta de capacidad."
+      ],
+      "claves": [
+        "Cada mala oculta diferente aspecto de Shakti divina.",
+        "Malas relacionadas a doshas ayurvédicas: kapha (agua), pitta (fuego), vata (aire).",
+        "Transparencia de malas permite reconexión con divinidad pura."
+      ],
+      "conceptos": [
+        {
+          "termino": "Anava mala",
+          "definicion": "Ocultamiento de Iccha Shakti; genera sentimiento de carencia, indignidad, incompletud."
+        },
+        {
+          "termino": "Mayiya mala",
+          "definicion": "Ocultamiento de Jnana Shakti; crea percepción de separación sin conexión a unidad universal."
+        },
+        {
+          "termino": "Karma mala",
+          "definicion": "Ocultamiento de Kriya Shakti; genera ansiedad de incapacidad para actuar y crear."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Reconoce en ti síntomas de cada mala: incompletud, separación, falta de poder.",
+          "Practica meditación para disolver Anava mala: cultiva sentimiento de dignidad.",
+          "Disuelve Mayiya mala: busca conexión y unidad en todo.",
+          "Supera Karma mala: cultiva confianza en tu capacidad creativa divina.",
+          "Restaura fe en Shakti completo dentro de ti."
+        ],
+        "comoSeUsa": "Cuando sientes carencia, separación o impotencia, reconoces una mala activa. Practica para disolverla."
+      },
+      "erroresComunes": [
+        "Ignorar que malas son ocultamientos normales; creer que solo otros las tienen.",
+        "Intentar forzar disolución en lugar de permitir transparencia natural.",
+        "Olvidar que malas no son 'pecado' sino velos que pueden caer."
+      ],
+      "ayudaMemoria": "AMK: Anava (falta), Mayiya (separación), Karma (impotencia)—tres velos que caen con gracia.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Identifica cuál mala domina hoy: ¿sientes indignidad, separación o impotencia?",
+          "Coloca mano en corazón; respira profundamente.",
+          "Chanta 'Yo soy digno de Shakti' (Anava), 'Yo soy uno' (Mayiya), o 'Yo puedo crear' (Karma).",
+          "Visualiza brillo de Shakti disolviendo la mala.",
+          "Siéntate en gratitud por la revelación."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué significa 'mala' en el contexto de la cosmología tántrica?",
+          "opciones": [
+            "Maldad",
+            "Polvo o suciedad que oscurece luz",
+            "Movimiento corporal",
+            "Fuerza destructiva"
+          ],
+          "correcta": 1,
+          "explicacion": "Mala significa polvo o suciedad; una capa en el espejo del corazón que oscurece la luz de la Shakti divina."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Anava mala está asociada con el ocultamiento de Jnana Shakti y genera percepción de separación.",
+          "correcta": false,
+          "explicacion": "Anava mala está asociada con ocultamiento de Iccha Shakti. Mayiya mala es la que genera percepción de separación (ocultamiento de Jnana Shakti)."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son las tres malas, qué Shakti oculta cada una, y qué sentimiento genera?",
+          "respuesta": "Anava (oculta Iccha Shakti, genera carencia); Mayiya (oculta Jnana Shakti, genera separación); Karma (oculta Kriya Shakti, genera impotencia).",
+          "explicacion": "Cada mala es un velo específico que oculta un aspecto diferente del poder divino, creando emociones limitantes correspondientes."
+        }
+      ]
+    },
+    {
+      "id": "1.7.5",
+      "chapter": 1,
+      "title": "Tres Gunas",
+      "ideaCentral": "Tres Gunas son cualidades de naturaleza que describe todo lo material; balance es óptimo.",
+      "explicacion": [
+        "Gunas son cualidades esenciales de naturaleza que componen todo material.",
+        "Tamas: condensante, enfriadora, oscura, hacia abajo, inercia silenciosa.",
+        "Rajas: expansiva, aceleradora, calentadora, hacia arriba, dinamismo.",
+        "Sattva: balanceadora, optimizadora, luz luminosa, correspondiente a consciencia.",
+        "Balance entre Tamas y Rajas crea Sattva, lugar óptimo para cualquier situación."
+      ],
+      "claves": [
+        "Tamas en equilibrio: necesaria calma y reposo.",
+        "Rajas en equilibrio: necesaria energía y actividad.",
+        "Sattva es balance dinámico, no estado estático."
+      ],
+      "conceptos": [
+        {
+          "termino": "Tamas",
+          "definicion": "Cualidad condensante, fría, inerte; tierra y agua; hacia abajo, pesada, oscura."
+        },
+        {
+          "termino": "Rajas",
+          "definicion": "Cualidad expansiva, caliente, dinámica; fuego y aire; hacia arriba, ligera, luminosa."
+        },
+        {
+          "termino": "Sattva",
+          "definicion": "Cualidad balanceadora que realza vida; luz, luminosidad, consciencia; óptima y armoniosa."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Observa Tamas (inercia, pesadez, oscuridad) en cuerpo y mente; levanta energía.",
+          "Observa Rajas (agitación, exceso, fuego) en práctica; calma con serenidad.",
+          "Busca Sattva: balance donde sientes claridad, ligereza y armonía.",
+          "Cultiva prácticas sátvicas: meditación, asanas equilibradas, dieta pura.",
+          "Reconoce que Sattva es danza entre Tamas y Rajas."
+        ],
+        "comoSeUsa": "En clase, crea Sattva: suficiente energía (Rajas) pero calma (Tamas). Balance es belleza."
+      },
+      "erroresComunes": [
+        "Creer que Tamas es siempre malo; ignorar necesidad de reposo.",
+        "Estar obsesionado con Rajas creyendo que más energía es mejor.",
+        "Esperar que Sattva sea estado permanente en lugar de dinámico.",
+        "Ignorar que prácticas pueden ser tamasicas, rajásicas o sátvicas."
+      ],
+      "ayudaMemoria": "TRS: Tamas frena, Rajas acelera, Sattva baila—yoga es encontrar el ritmo del corazón.",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "Observa: ¿qué domina hoy? ¿Pesadez (Tamas)? ¿Agitación (Rajas)?",
+          "Si Tamas: levántate, respira profundamente, muévete con alegría.",
+          "Si Rajas: siéntate, respira lento, cultiva calma interna.",
+          "Busca el punto medio donde sientes equilibrio (Sattva).",
+          "Permanece en ese balance 1 minuto."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál de las tres Gunas representa la cualidad de inercia, pesadez y oscuridad?",
+          "opciones": [
+            "Rajas",
+            "Sattva",
+            "Tamas",
+            "Shakti"
+          ],
+          "correcta": 2,
+          "explicacion": "Tamas es la guna condensante, fría, inerte, hacia abajo, relacionada con tierra y agua."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "El objetivo del yoga es alcanzar y mantener un estado completamente sátvico todo el tiempo.",
+          "correcta": false,
+          "explicacion": "Sattva es un balance dinámico entre Tamas y Rajas. Es un punto de óptimo movimiento constante, no un estado permanente fijo."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo se relacionan las tres Gunas con las prácticas de yoga y cómo pueden aplicarse en la vida diaria?",
+          "respuesta": "Las prácticas pueden ser tamasicas (pesadas, oscuras), rajásicas (agitadas, calientes) o sátvicas (equilibradas, claras). El objetivo es crear Sattva en cuerpo y mente mediante prácticas y elecciones de vida.",
+          "explicacion": "Reconociendo dominancia de Tamas o Rajas, puedes ajustar práctica y vida para cultivar Sattva—el estado óptimo de claridad, equilibrio y armonía."
+        }
+      ]
+    },
+    {
+      "id": "1.8",
+      "chapter": 1,
+      "title": "Las ocho ramas del yoga",
+      "ideaCentral": "Patanjali codifica ocho ramas necesarias en orden para recibir frutos plenos de yoga.",
+      "explicacion": [
+        "Patanjali fue místico que vivió 500-200 años a.C., alma reencarnada.",
+        "Asignó ocho ramas necesarias, todas, para práctica plena de yoga.",
+        "Debe realizarse en orden progresivo, comenzando por Yama (ética).",
+        "Estudiantes occidentales comienzan usualmente en rama tercera: Asanas.",
+        "Todas ramas se entrelazan progresivamente hacia liberación final."
+      ],
+      "claves": [
+        "Ocho ramas forman estructura progresiva de purificación.",
+        "Primeras dos (Yama, Niyama) son fundamentos éticos.",
+        "Últimas dos (Dhyana, Samadhi) son estados meditación profunda."
+      ],
+      "conceptos": [
+        {
+          "termino": "Yama",
+          "definicion": "Cinco códigos morales externos: Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha."
+        },
+        {
+          "termino": "Niyama",
+          "definicion": "Observancias internas; disciplinas personales hacia purificación."
+        },
+        {
+          "termino": "Asana",
+          "definicion": "Posturas físicas; tercera rama donde occidentales comienzan práctica."
+        },
+        {
+          "termino": "Samadhi",
+          "definicion": "Octava rama; absorción total, estado de unión con lo divino."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Comprende Yama: Ahimsa (no violencia) con cuerpo, mente, otros.",
+          "Practica Satya (sinceridad) siendo honesto contigo mismo sobre limitaciones.",
+          "Asteya: evita comparaciones y celos en práctica.",
+          "Brahmacharya: modérate en gasto de energía; conserva vitalidad.",
+          "Aparigraha: desapego gradual de posesiones y expectativas.",
+          "Recuerda que asanas sirven primero estos principios éticos."
+        ],
+        "comoSeUsa": "Las ocho ramas son escalera. No puedes llegar al piso 8 (Samadhi) saltando los inferiores."
+      },
+      "erroresComunes": [
+        "Comenzar solo con posturas (Asanas) ignorando Yama y Niyama.",
+        "Creer que Samadhi es meta final en lugar de parte del camino.",
+        "Practicar Asanas violentamente violando Ahimsa."
+      ],
+      "ayudaMemoria": "YNA DPDS: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi.",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas ramas del yoga designó Patanjali en los Yoga Sutras?",
+          "opciones": [
+            "Cinco ramas",
+            "Seis ramas",
+            "Ocho ramas",
+            "Diez ramas"
+          ],
+          "correcta": 2,
+          "explicacion": "Patanjali asignó ocho ramas necesarias para poder recibir los frutos de una práctica plena de yoga."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "La tercera rama (Asana) es por donde comienzan todos los yoguis sin excepción.",
+          "correcta": false,
+          "explicacion": "Aunque las ocho ramas deben realizarse en orden, los estudiantes occidentales comienzan usualmente en la tercera etapa (Asanas) debido a menor familiaridad con tradiciones orientales."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuáles son los cinco códigos morales de Yama (primera rama) y cómo pueden aplicarse a tu práctica de yoga?",
+          "respuesta": "Ahimsa (no violencia), Satya (sinceridad), Asteya (no robar), Brahmacharya (continencia), Aparigraha (no apego). Se aplican respetando límites, siendo honesto, evitando comparaciones, moderando energía, y desapegándose.",
+          "explicacion": "Cada código moral no es solo regla externa sino principio que transforma la práctica de yoga en disciplina que cultiva virtud y purificación."
+        }
+      ]
+    },
+    {
+      "id": "1.9",
+      "chapter": 1,
+      "title": "Las tres Aes",
+      "ideaCentral": "Actitud, alineamiento y acción son tres pilares que generan revelación, claridad y óptima salud.",
+      "explicacion": [
+        "Tres Aes son conceptos fundamentales a nivel espiritual, mental y físico.",
+        "Actitud es voluntad para hacer, conocer, ser; intención con poder.",
+        "Alineamiento alinea corazón-mente con supremo en equilibrio dar-recibir.",
+        "Acción es esfuerzo consciente en plenitud de capacidad propia.",
+        "Juntas generan revelación (espiritual), claridad (mental), salud óptima (física)."
+      ],
+      "claves": [
+        "Actitud requiere balance entre enfoque individual y apertura a Gracia.",
+        "Alineamiento es suavizar defensas y mitigar egoísmos.",
+        "Acción a plenitud lleva libertad y transformación."
+      ],
+      "conceptos": [
+        {
+          "termino": "Actitud",
+          "definicion": "Voluntad para hacer, conocer, ser; intención animada por poder e significado."
+        },
+        {
+          "termino": "Alineamiento",
+          "definicion": "Estado donde corazón y mente están alineados con lo Supremo en balance."
+        },
+        {
+          "termino": "Acción",
+          "definicion": "Esfuerzo consciente realizado a plenitud, o máxima capacidad en momento dado."
+        },
+        {
+          "termino": "Purna",
+          "definicion": "Plenitud; realizar acción a plenitud y máxima capacidad propia."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Cultiva actitud noble: aspiración a conciencia, liberación, amor, celebración colectiva.",
+          "Vacía tu individualidad para recibir Gracia; equilibra dar y recibir.",
+          "Mantén deseo por libertad, amor, conocimiento como virtudes del corazón.",
+          "En cada acción: da 100% a capacidad; actúa con 'mente del principiante'.",
+          "Celebra cada acción, pequeña o grande, como expresión divina."
+        ],
+        "comoSeUsa": "Antes de clase: establece actitud (intención), alinea con lo Supremo, actúa con plenitud en cada asana."
+      },
+      "erroresComunes": [
+        "Actitud forzada sin conexión al corazón; intención hueca.",
+        "Alineamiento que busca perfección externa en lugar de interna.",
+        "Acción desde fuerza bruta en lugar de plenitud consciente.",
+        "Ignorar beneficios espirituales, mentales y físicos integrados."
+      ],
+      "ayudaMemoria": "AAA: Actitud (intención + poder), Alineamiento (corazón abierto), Acción (plenitud).",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "ACTITUD: declara tu intención noble para hoy (libertad, amor, conexión).",
+          "ALINEAMIENTO: coloca mano en corazón; alinéate con lo Supremo con apertura.",
+          "ACCIÓN: realiza una tarea cotidiana con plenitud consciente (comer, caminar).",
+          "CELEBRACIÓN: reconoce que esta acción era expresión divina."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuáles son los tres planos en que actúan las Tres Aes?",
+          "opciones": [
+            "Físico, emocional, mental",
+            "Espiritual, mental, físico",
+            "Público, privado, secreto",
+            "Pasado, presente, futuro"
+          ],
+          "correcta": 1,
+          "explicacion": "Las Tres Aes generan efectos en tres planos: espiritual (revelación), mental (claridad), físico (óptima salud)."
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "La acción en yoga debe realizarse con máximo esfuerzo físico, independientemente de la capacidad personal.",
+          "correcta": false,
+          "explicacion": "Purna significa realizar acción a plenitud de capacidad propia en ese momento. Es diferente a máximo esfuerzo bruto."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo se relacionan las Tres Aes con el concepto de 'mente del principiante' y el equilibrio entre dar y recibir?",
+          "respuesta": "La actitud requiere mente del principiante (humildad, apertura); alineamiento es equilibrio entre dar esfuerzo consciente y recibir Gracia; acción plenitud realizada con este balance.",
+          "explicacion": "Las Tres Aes forman un ciclo integrado: actitud abierta permite alineamiento con lo divino, que facilita acción auténtica en plenitud."
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "chapter": 2,
+      "title": "Anatomía",
+      "ideaCentral": "El cuerpo humano integra huesos, articulaciones y músculos en tres planos de movimiento.",
+      "explicacion": [
+        "Huesos: estructura; Articulaciones: conexión; Músculos: movilidad y estabilidad",
+        "Plano sagital: divide longitudinalmente derecha e izquierda",
+        "Plano frontal: divide delante y atrás (aducción/abducción)",
+        "Plano transversal: divide superior e inferior (rotación)"
+      ],
+      "claves": [
+        "Tres sistemas: estructura, conexión, movilidad",
+        "Tres planos: sagital, frontal, transversal",
+        "Cuerpo adulto: 206 huesos (80 axiales, 126 apendiculares)"
+      ],
+      "conceptos": [
+        {
+          "termino": "Anatomía",
+          "definicion": "Interacción de huesos, articulaciones y músculos en el movimiento corporal"
+        },
+        {
+          "termino": "Pronación",
+          "definicion": "Rotación interna donde radio y ulna se cruzan"
+        },
+        {
+          "termino": "Supinación",
+          "definicion": "Rotación externa donde radio y ulna quedan paralelos"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Identificar los tres planos en posturas de pie",
+          "Observar movimientos de rotación, flexión y aducción",
+          "Practicar pronación y supinación con los brazos"
+        ],
+        "comoSeUsa": "Entender los planos ayuda a dirigir movimientos seguros en asanas y evitar lesiones"
+      },
+      "erroresComunes": [
+        "Confundir plano frontal con sagital",
+        "Ignorar que múltiples articulaciones actúan en un movimiento",
+        "Forzar rotaciones externas sin comprender estructura ósea"
+      ],
+      "ayudaMemoria": "SPT: Sagital (izq/der), Plano frontal (adelante/atrás), Transversal (arriba/abajo)",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos huesos tiene el cuerpo adulto?",
+          "opciones": [
+            "180",
+            "206",
+            "226",
+            "250"
+          ],
+          "explicacion": "El cuerpo adulto posee 206 huesos: 80 axiales y 126 apendiculares",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "La pronación y supinación ocurren en los brazos",
+          "explicacion": "Pronación (rotación interna) y supinación (rotación externa) ocurren cuando el radio y ulna cambian de posición",
+          "correcta": true
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la función principal de las articulaciones?",
+          "respuesta": "Conectar los huesos y permitir el movimiento",
+          "explicacion": "Las articulaciones son las conexiones entre huesos que permiten la movilidad"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "chapter": 2,
+      "title": "Principios básicos de práctica y enseñanza",
+      "ideaCentral": "Respiración ujjayi, intención, balance, bandhas y drishti integran cuerpo y energía.",
+      "explicacion": [
+        "Ujjayi: respiración diafragmática profunda y victoriosa",
+        "Intención: surge del corazón con afirmación positiva",
+        "Balance: integración muscular con flujo orgánico natural",
+        "Bandhas: bloqueos energéticos que redirigen prana",
+        "Drishti: enfoque interno (intención) y externo (fijación)"
+      ],
+      "claves": [
+        "Respiración ujjayi: base de toda sincronización",
+        "Bandhas: mula (raíz), uddiyana (ombligo), jalandhara (garganta)",
+        "Esquinas del templo: hombros y caderas como anclajes"
+      ],
+      "conceptos": [
+        {
+          "termino": "Ujjayi",
+          "definicion": "Respiración diafragmática que activa chakras desde abdomen a garganta"
+        },
+        {
+          "termino": "Bandha",
+          "definicion": "Bloqueo energético que sostiene y redirige prana hacia sushumna nadi"
+        },
+        {
+          "termino": "Drishti",
+          "definicion": "Punto de enfoque que concentra la intención y energía mental"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Practicar ujjayi 5 minutos antes de asanas",
+          "Establecer intención clara al inicio de práctica",
+          "Seleccionar drishti apropiado para cada postura"
+        ],
+        "comoSeUsa": "Estos principios se aplican en TODA postura yoga para sincronizar movimiento, respiración y energía"
+      },
+      "erroresComunes": [
+        "Respirar superficialmente en lugar de ujjayi profunda",
+        "Fijar intención desde el ego en lugar del corazón",
+        "Ignorar bandhas y perder eficiencia energética"
+      ],
+      "ayudaMemoria": "UBD: Ujjayi (respiración), Bandhas (bloqueos), Drishti (enfoque)",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate en postura cómoda, cierra los ojos",
+          "Respira ujjayi: cubre la glotis, suena como océano",
+          "Establece intención del corazón en silencio",
+          "Practica mula bandha: contrae perineo, sostén 3 respiraciones"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el propósito principal de ujjayi?",
+          "opciones": [
+            "Aumentar volumen del sonido",
+            "Sincronizar movimiento con respiración profunda",
+            "Fortalecer garganta",
+            "Mejorar el sueño"
+          ],
+          "explicacion": "Ujjayi es una respiración diafragmática que se sincroniza con los movimientos de la práctica",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Uddiyana bandha se activa en la garganta",
+          "explicacion": "Uddiyana bandha se activa en el ombligo, llevándolo hacia la espina dorsal. Jalandhara bandha se activa en la garganta",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Desde dónde debe surgir la intención en yoga?",
+          "respuesta": "Del corazón",
+          "explicacion": "La intención debe salir de la felicidad y verdad del corazón, no del ego"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "chapter": 2,
+      "title": "Principios Universales de Alineamiento",
+      "ideaCentral": "Cinco principios biomecánicos generan alineamiento óptimo, prana fluido y libertad espiritual.",
+      "explicacion": [
+        "1. Establecer base y abrirse a gracia: enraízate naturalmente",
+        "2-5. Continuarán con otros principios en práctica",
+        "Costados se alargan, cuerpo interno brilla",
+        "Circulitos pélvicos y riñones se benefician",
+        "Beneficios: espiritual (revelación), mental (claridad), física (salud)"
+      ],
+      "claves": [
+        "Cinco principios universales de alineamiento",
+        "Base + Gracia = expansión natural del cuerpo",
+        "Movimiento: de atrás hacia adelante, centro a periferia"
+      ],
+      "conceptos": [
+        {
+          "termino": "Patrón óptimo",
+          "definicion": "Versión energética del cuerpo que representa alineamiento ideal"
+        },
+        {
+          "termino": "Abrirse a la gracia",
+          "definicion": "Actitud de apertura y receptividad al poder universal"
+        },
+        {
+          "termino": "Espiral interna",
+          "definicion": "Rotación muscular que precede y facilita la espiral externa"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Establece base firme en pies o manos según postura",
+          "Abre pecho y ensancha costados",
+          "Muévete desde centro hacia la periferia del cuerpo",
+          "Primero espiral interna, luego espiral externa"
+        ],
+        "comoSeUsa": "Estos principios se aplican a TODAS las asanas para crear alineamiento seguro y flujo energético óptimo"
+      },
+      "erroresComunes": [
+        "Ignorar la base y solo enfocarse en la parte superior",
+        "Activar espiral externa antes que la interna",
+        "No abrirse a la gracia; practicar con tensión y fuerza bruta",
+        "Ajustar pierna frontal antes que la trasera"
+      ],
+      "ayudaMemoria": "BIG = Base enraizada, Intención abierta a Gracia, Integración del cuerpo",
+      "microRutina": {
+        "duracionMin": 4,
+        "pasos": [
+          "De pie en tadasana, siente los cuatro puntos de pies",
+          "Abre pecho, alarga costados, ensancha espalda",
+          "Inhala gracia en corazón, exhala tensión",
+          "Practica espiral interna (giro muslos hacia adentro)",
+          "Añade espiral externa (giro muslos hacia afuera)"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el primer paso de los Principios Universales de Alineamiento?",
+          "opciones": [
+            "Rotar las caderas",
+            "Establecer base y abrirse a la gracia",
+            "Levantar el pecho",
+            "Estirar los brazos"
+          ],
+          "explicacion": "El primer principio requiere contacto firme con tierra y actitud de apertura receptiva",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "La espiral externa debe activarse antes que la espiral interna",
+          "explicacion": "La espiral interna siempre precede y facilita la espiral externa en el alineamiento correcto",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo beneficia el alineamiento correcto al plano espiritual?",
+          "respuesta": "Alinea la energía con lo divino, generando revelación (pratyabhijana) y liberación del gozo",
+          "explicacion": "Cuando el cuerpo se alinea con el patrón óptimo, la energía fluye armónicamente con lo divino"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "chapter": 2,
+      "title": "Cinco posiciones de los Brazos",
+      "ideaCentral": "Cinco posiciones categorizan toda posición de brazos en el cuerpo para alineamiento consistente.",
+      "explicacion": [
+        "Posición 1: Neutra, lateral, en línea con columna",
+        "Posición 2: Frontal, perpendicular a columna",
+        "Posición 3: Lateral perpendicular, codos hacia arriba",
+        "Posición 4: Posterior, perpendicular a columna",
+        "Posición 5: Sobre cabeza, en línea con columna"
+      ],
+      "claves": [
+        "Cinco posiciones categorizan alineamiento de brazos",
+        "Posiciones 1 y 5 alineadas con columna vertebral",
+        "Posiciones 2, 3, 4 perpendiculares a columna"
+      ],
+      "conceptos": [
+        {
+          "termino": "Posición neutra",
+          "definicion": "Brazos laterales en línea con columna, codos miran adelante"
+        },
+        {
+          "termino": "Posición perpendicular",
+          "definicion": "Brazos extendidos a los lados o adelante, formando ángulo recto con torso"
+        },
+        {
+          "termino": "Alineamiento de hombro",
+          "definicion": "Colocación correcta del hombro que facilita movimiento seguro del brazo"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Identifica posición de brazos en cada asana",
+          "Practica transiciones entre las cinco posiciones",
+          "Verifica alineamiento de codos y hombros en cada posición"
+        ],
+        "comoSeUsa": "Las cinco posiciones son marco universal para analizar y corregir alineamiento de brazos sin importar la asana"
+      },
+      "erroresComunes": [
+        "Torcer codos sin alineación coherente",
+        "Elevar hombros hacia orejas en lugar de bajarlos",
+        "Colocar brazos en ángulo incorrecto respecto a columna",
+        "No mantener consistencia de posición entre asanas"
+      ],
+      "ayudaMemoria": "5 POSICIONES: 1-Neutral, 2-Frontal, 3-Lateral UP, 4-Posterior, 5-Sobre cabeza",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "De pie en tadasana, practica posición 1: brazos laterales",
+          "Levanta a posición 5: brazos sobre cabeza",
+          "Baja a posición 2: brazos frontal perpendicular",
+          "Sube a posición 3: brazos lateral perpendicular (codos hacia arriba)",
+          "Continúa hasta dominar las cinco posiciones fluidamente"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál posición tiene los brazos en línea con la columna vertebral?",
+          "opciones": [
+            "1 y 3",
+            "1 y 5",
+            "2 y 4",
+            "3 y 5"
+          ],
+          "explicacion": "Posición 1 (neutra lateral) y Posición 5 (sobre cabeza) están alineadas con la columna",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "En la posición neutral, el pliegue del codo gira hacia atrás",
+          "explicacion": "En la posición neutral, el pliegue del codo gira para mirar hacia adelante (frontal)",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Por qué son importantes las cinco posiciones de brazos?",
+          "respuesta": "Proporcionan un marco universal para analizar y corregir alineamiento en cualquier asana",
+          "explicacion": "Las cinco posiciones permiten consistencia en la instrucción y seguridad en la práctica"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "chapter": 2,
+      "title": "Alineamiento de Manos y Muñecas",
+      "ideaCentral": "Cuatro esquinas de mano crean base estable; dedos se extienden como rayos solares.",
+      "explicacion": [
+        "Cuatro esquinas: índice, base pulgar, meñique, luna base",
+        "Muñecas alineadas con plano frontal cuando es base",
+        "Dedos se abren energéticamente desde punto central",
+        "Separar dedos = energía muscular; juntar = energía orgánica"
+      ],
+      "claves": [
+        "Cuatro esquinas de mano distribuyen peso uniformemente",
+        "Dedos se extienden como rayos del sol",
+        "Energía muscular (abrir) y orgánica (cerrar) se balancean"
+      ],
+      "conceptos": [
+        {
+          "termino": "Cuatro esquinas de mano",
+          "definicion": "Puntos de contacto: dedo índice, pulgar, meñique y base luna"
+        },
+        {
+          "termino": "Energía muscular en manos",
+          "definicion": "Acción de abrir y separar dedos para establecer fundamento firme"
+        },
+        {
+          "termino": "Energía orgánica en manos",
+          "definicion": "Acción de juntar dedos para crear conexión y fluidez"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Coloca manos en posición de mesa (4 puntos en suelo)",
+          "Presiona cuatro esquinas de cada mano uniformemente",
+          "Abre dedos completamente, luego reúnelos",
+          "Siente la diferencia entre energía muscular y orgánica"
+        ],
+        "comoSeUsa": "Aplicar en posiciones donde manos son base: adho mukha svanasana, tabla, inversiones en manos"
+      },
+      "erroresComunes": [
+        "Colocar peso solo en palma, ignorando dedos",
+        "Dedos muy juntos sin distribución de energía",
+        "Muñecas torcidas en lugar de alineadas",
+        "No mantener esquinas durante cambios de postura"
+      ],
+      "ayudaMemoria": "FOUR CORNERS: Índice, Pulgar, Meñique, Luna base distribuyen peso equitativamente",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas esquinas tiene la mano para distribuir peso?",
+          "opciones": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "explicacion": "Las cuatro esquinas son: dedo índice, pulgar, meñique y base de la luna",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Separar dedos se relaciona con la energía orgánica",
+          "explicacion": "Separar dedos es energía muscular. Juntar dedos es energía orgánica",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cómo deben alinearse las muñecas cuando las manos son base?",
+          "respuesta": "El pliegue frontal de la muñeca debe estar alineado con el plano frontal del cuerpo",
+          "explicacion": "La alineación correcta de muñecas previene lesiones y mejora el flujo energético"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "chapter": 2,
+      "title": "Alineamiento de Cuello y Cabeza",
+      "ideaCentral": "Cabeza alineada con extensión uniforme del cráneo; párpados en mismo plano vertical.",
+      "explicacion": [
+        "Anterior y posterior del cráneo se extienden hacia arriba uniformemente",
+        "Párpados anteriores alineados en mismo plano vertical",
+        "Alineamiento correcto permite flujo prana y energía",
+        "Beneficios: espiritual (revelación), mental (claridad), física (salud)"
+      ],
+      "claves": [
+        "Extensión uniforme de partes anterior y posterior del cráneo",
+        "Párpados en plano vertical = ojos balanceados",
+        "Alineamiento conecta energía con lo divino"
+      ],
+      "conceptos": [
+        {
+          "termino": "Alineamiento de cabeza",
+          "definicion": "Posición de cabeza donde partes anterior y posterior tienen extensión uniforme"
+        },
+        {
+          "termino": "Pratyabhijana",
+          "definicion": "Percepción directa de lo divino a través del reconocimiento de unidad en el ser"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "En tadasana, coloca cabeza como si fuera sostenida por hilo desde coronilla",
+          "Verifica que párpados anteriores estén en plano vertical",
+          "Siente extensión del cráneo tanto adelante como atrás",
+          "Mantén cuello neutral, sin girar ni inclinar"
+        ],
+        "comoSeUsa": "El alineamiento correcto de cuello y cabeza es esencial en todas las asanas para prevenir tensión"
+      },
+      "erroresComunes": [
+        "Proyectar cabeza hacia adelante",
+        "Inclinar cabeza a un lado",
+        "Girar cuello sin alinear con columna",
+        "Concentrar extensión solo en parte frontal del cráneo"
+      ],
+      "ayudaMemoria": "HEAD LEVEL: Extiende tanto adelante como atrás, párpados en plano vertical",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cómo deben estar los párpados en el alineamiento correcto?",
+          "opciones": [
+            "Uno arriba del otro",
+            "En mismo plano vertical",
+            "Ligeramente diagonales",
+            "Invertidos"
+          ],
+          "explicacion": "Los párpados anteriores inferiores deben estar generalmente en el mismo plano vertical",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Solo la parte anterior del cráneo debe extenderse hacia arriba",
+          "explicacion": "Tanto la parte anterior como la posterior del cráneo deben extenderse hacia arriba uniformemente",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es uno de los beneficios del alineamiento correcto de cuello y cabeza?",
+          "respuesta": "Permite revelación, claridad mental y salud óptima",
+          "explicacion": "El alineamiento correcto facilita el flujo de prana y energía en el cuerpo"
+        }
+      ]
+    },
+    {
+      "id": "2.7",
+      "chapter": 2,
+      "title": "Punto Focal",
+      "ideaCentral": "Centro de poder donde energía muscular se acumula y energía orgánica irradia hacia afuera.",
+      "explicacion": [
+        "Punto focal: esfera pequeña del tamaño de manzana",
+        "Tres ubicaciones: centro pelvis, fondo corazón, paladar superior",
+        "Energía muscular converge; energía orgánica se extiende",
+        "Solo uno activo por postura, cerca de área de mayor peso",
+        "Comparable a mini sol que atrae y refleja prana"
+      ],
+      "claves": [
+        "Punto focal es centro de poder en cada asana",
+        "Tres posibles ubicaciones según tipo de postura",
+        "Energía muscular interna, energía orgánica externa"
+      ],
+      "conceptos": [
+        {
+          "termino": "Punto focal",
+          "definicion": "Centro energético de poder donde se acumula energía muscular y se extiende energía orgánica"
+        },
+        {
+          "termino": "Energía muscular",
+          "definicion": "Fuerza que se acumula en punto focal desde la periferia"
+        },
+        {
+          "termino": "Energía orgánica",
+          "definicion": "Fuerza que irradia desde punto focal hacia la periferia del cuerpo"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Identifica qué área lleva mayor peso en tu postura",
+          "Localiza punto focal más cercano a esa área",
+          "Visualiza esfera energética pequeña en ese punto",
+          "Siente convergencia de energía muscular al punto",
+          "Permite irradiación de energía orgánica hacia afuera"
+        ],
+        "comoSeUsa": "El punto focal es referencia para dirigir energía correctamente en cada asana y profundizar la práctica"
+      },
+      "erroresComunes": [
+        "Confundir ubicación correcta del punto focal",
+        "Intentar usar múltiples puntos focales simultáneamente",
+        "Ignorar la conexión entre punto focal y distribución de peso",
+        "No mantener focal estable durante transiciones"
+      ],
+      "ayudaMemoria": "TRES FOCOS: Pelvis (asanas de pie/sentadas), Corazón (extensiones), Paladar (inversiones de cabeza)",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "En tadasana, siente donde lleva más peso (pies)",
+          "El punto focal está en centro de pelvis (línea sacro-coxis)",
+          "Visualiza mini sol allí, atrayendo energía desde extremidades",
+          "En uttanasana (plegaria), focal sigue en pelvis",
+          "En adho mukha svanasana, focal se mueve a corazón",
+          "En sirsasana, focal sube a paladar superior"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el punto focal en posturas de pie como tadasana?",
+          "opciones": [
+            "Paladar superior",
+            "Fondo del corazón",
+            "Centro de la pelvis",
+            "Plexo solar"
+          ],
+          "explicacion": "En posturas de pie, el punto focal se encuentra en el centro de la pelvis, donde intersectan circuitos pélvicos y del muslo",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Múltiples puntos focales pueden estar activos simultáneamente en una postura",
+          "explicacion": "Solo uno de los puntos focales permanece activo en cualquier postura dada, usualmente el más cercano a área de mayor peso",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo se relaciona el punto focal con las dos energías principales?",
+          "respuesta": "Energía muscular converge AL punto focal; energía orgánica irradia DESDE el punto focal hacia afuera",
+          "explicacion": "El punto focal es la convergencia de energía muscular interna y la fuente de irradiación de energía orgánica"
+        }
+      ]
+    },
+    {
+      "id": "2.8",
+      "chapter": 2,
+      "title": "Los Siete Circuitos",
+      "ideaCentral": "Siete circuitos de energía rotan en secciones del cuerpo, mejorando alineamiento y flujo pránico.",
+      "explicacion": [
+        "Circuitos: flujos circulares de energía sutil y refinada",
+        "Siete secciones: tobillo, pantorrilla, muslo, pelvis, riñones, hombros, cráneo",
+        "Fluyen independientemente en ambos lados del cuerpo",
+        "Inician desde tobillo, suben y rotan circularmente",
+        "Posteriores (suave) vs. anteriores (firme)"
+      ],
+      "claves": [
+        "Siete circuitos corresponden a siete secciones corporales",
+        "Cada circuito tiene dos lados como engranajes",
+        "Inicio posterior = suave; inicio anterior = firme"
+      ],
+      "conceptos": [
+        {
+          "termino": "Circuito",
+          "definicion": "Flujo circular de energía sutil que mejora alineamiento en sección específica del cuerpo"
+        },
+        {
+          "termino": "Vector primario",
+          "definicion": "Flujo principal de energía muscular y orgánica desde y hacia punto focal"
+        },
+        {
+          "termino": "Vector secundario",
+          "definicion": "Movimiento refinado de energía (circuitos) que mejora alineamiento sin reemplazar vector primario"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Activar circuitos desde base (pies) hacia arriba",
+          "Comenzar con circuito del tobillo en cada asana",
+          "Avanzar secuencialmente: tobillo → pantorrilla → muslo → pelvis",
+          "Mantener ambos lados del cuerpo activados simultáneamente"
+        ],
+        "comoSeUsa": "Los circuitos son refinadores precisos que optimizan alineamiento después de establecer vector primario energético"
+      },
+      "erroresComunes": [
+        "Activar circuitos antes de establecer base sólida",
+        "Olvidar que circuitos existen en ambos lados corporales",
+        "Saltarse circuitos intermedios",
+        "Confundir dirección de flujo circular"
+      ],
+      "ayudaMemoria": "SIETE CIRCUITOS: Tobillo, Pantorrilla, Muslo, Pelvis, Riñones, Hombros, Cráneo (de abajo hacia arriba)",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "En tadasana, activa circuito del tobillo: rotación circular en ambos lados",
+          "Sube a circuito de pantorrilla: visualiza rotación de la parte media de la pierna",
+          "Continúa con muslo: rotación grande en toda la pierna superior",
+          "Pelvis: rotación en cadera y sacro",
+          "Riñones: rotación en zona lumbar (espalda baja)",
+          "Hombros: rotación en cintura escapular",
+          "Cráneo: rotación energética en cabeza"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuántos circuitos principales existen en el cuerpo?",
+          "opciones": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "explicacion": "Los Siete Circuitos fluyen en: tobillo, pantorrilla, muslo, pelvis, riñones, hombros y cráneo",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Los circuitos solo fluyen en el lado derecho del cuerpo",
+          "explicacion": "Los circuitos fluyen independientemente en ambos lados del cuerpo, como engranajes de dos lados",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cuál es la diferencia entre iniciar circuitos desde el lado posterior vs. anterior?",
+          "respuesta": "Posterior = acción suave, silenciosa, expansiva; Anterior = acción firme, endurecedora, de más afianza",
+          "explicacion": "La dirección de inicio del flujo circular afecta la calidad de la energía generada en la asana"
+        }
+      ]
+    },
+    {
+      "id": "2.9",
+      "chapter": 2,
+      "title": "Asanas",
+      "ideaCentral": "Catálogo de 95+ posturas de pie, sentadas, acostadas, invertidas y equilibrios.",
+      "explicacion": [
+        "Posturas de pie: tadasana, uttanasana, virabhadrasana, ardha chandrasana",
+        "Posturas sentadas: flexiones hacia adelante, rotaciones",
+        "Posturas acostadas: extensiones hacia atrás, rotaciones laterales",
+        "Inversiones: sirsasana, sarvangasana, adho mukha svanasana",
+        "Equilibrios y variaciones complejas progresivas"
+      ],
+      "claves": [
+        "95+ asanas categorizadas por tipo y complejidad",
+        "Cada asana tiene variaciones y progresiones",
+        "La secuencia progresa de simple a compleja"
+      ],
+      "conceptos": [
+        {
+          "termino": "Asana",
+          "definicion": "Postura física practicada en yoga para alinear cuerpo, mente y espíritu"
+        },
+        {
+          "termino": "Variación",
+          "definicion": "Adaptación de una asana para diferentes niveles o capacidades"
+        },
+        {
+          "termino": "Progresión",
+          "definicion": "Avance secuencial de asanas simples a complejas"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Selecciona asanas según nivel: principiante, intermedio, avanzado",
+          "Practica posturas de pie primero para establecer fundamento",
+          "Añade inversiones solo después de dominar posturas básicas",
+          "Incorpora variaciones progresivamente"
+        ],
+        "comoSeUsa": "El catálogo de asanas guía la construcción de secuencias seguras y progresivas"
+      },
+      "erroresComunes": [
+        "Intentar asanas avanzadas sin fundamento",
+        "Ignorar variaciones para diferentes capacidades",
+        "Practicar sin considerar alineamiento universal",
+        "Cambiar postura sin completar trabajo energético"
+      ],
+      "ayudaMemoria": "PROGRESIÓN ASANAS: Pie → Sentadas → Acostadas → Invertidas → Equilibrios → Variaciones",
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas asanas aproximadamente se presentan en el catálogo Krama?",
+          "opciones": [
+            "30",
+            "50",
+            "95+",
+            "150"
+          ],
+          "explicacion": "El catálogo incluye más de 95 asanas diferentes categorizadas por tipo",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Las posturas de pie deben practicarse antes de aprender inversiones",
+          "explicacion": "Las posturas de pie establecen el fundamento y alineamiento necesarios para las inversiones más complejas",
+          "correcta": true
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Por qué es importante practicar variaciones de asanas?",
+          "respuesta": "Para adaptarse a diferentes niveles, capacidades y para progresar gradualmente",
+          "explicacion": "Las variaciones permiten que cada estudiante practique de forma segura y apropiada para su nivel"
+        }
+      ]
+    },
+    {
+      "id": "2.10",
+      "chapter": 2,
+      "title": "Saludos al Sol y a la Luna",
+      "ideaCentral": "Secuencias de 9 ó 17 movimientos sincronizados con respiración ujjayi.",
+      "explicacion": [
+        "Tradición: saludos al amanecer preparan cuerpo para asanas",
+        "Surya Namaskar: 9 ó 17 vinyasas (movimiento + respiración)",
+        "Sincronización: una respiración ujjayi = un movimiento",
+        "Beneficios: activar digestión, masajear órganos, aumentar ritmo cardíaco",
+        "Unen cuerpo, mente y espíritu"
+      ],
+      "claves": [
+        "Surya Namaskar: sincronización perfeccionada de movimiento y respiración",
+        "Ujjayi + Vinyasa = base de toda secuencia dinámica",
+        "Nueve y diecisiete vinyasas: dos secuencias tradicionales"
+      ],
+      "conceptos": [
+        {
+          "termino": "Surya Namaskar",
+          "definicion": "Saludo al Sol: secuencia de posturas sincronizadas con respiración ujjayi"
+        },
+        {
+          "termino": "Vinyasa",
+          "definicion": "Sistema de movimiento y respiración: un movimiento por una respiración"
+        },
+        {
+          "termino": "Ujjayi",
+          "definicion": "Respiración victoriosa que acompaña cada movimiento del vinyasa"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Aprende postura por postura del Saludo al Sol",
+          "Sincroniza cada movimiento con una respiración ujjayi completa",
+          "Practica ambas secuencias (9 y 17 vinyasas)",
+          "Repite 3-5 rondas para calentar cuerpo completo",
+          "Mantén ritmo constante y fluido"
+        ],
+        "comoSeUsa": "Los Saludos al Sol son calentamiento esencial que prepara cuerpo para asanas más exigentes"
+      },
+      "erroresComunes": [
+        "Respirar rápidamente en lugar de ujjayi profunda",
+        "Perder sincronización entre movimiento y respiración",
+        "Acelerar ritmo en lugar de mantener constante",
+        "Ignorar alineamiento en posturas del saludo",
+        "Practicar sin intención devocional"
+      ],
+      "ayudaMemoria": "SURYA NAMASKAR: 9 ó 17 Vinyasas = Sincronización Movimiento + Respiración Ujjayi",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "De pie, pratica postura 1: Tadasana con manos en Anjali Mudra",
+          "Inhala: brazos hacia arriba, ligero arco (postura 2)",
+          "Exhala: plegaria hacia adelante, uttanasana (postura 3)",
+          "Inhala: levanta torso mitad, mirada adelante (postura 4)",
+          "Exhala: plataforma/tabla o cuatro puntos en suelo (postura 5)",
+          "Inhala: pecho hacia adelante, bhujangasana leve (postura 6)",
+          "Exhala: adho mukha svanasana (postura 7)",
+          "Continúa hasta regresar a tadasana (postura 9)"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas vinyasas tiene la primera secuencia tradicional del Saludo al Sol?",
+          "opciones": [
+            "5",
+            "7",
+            "9",
+            "17"
+          ],
+          "explicacion": "El primer Saludo al Sol tradicional consta de nueve vinyasas (movimientos sincronizados con respiración)",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "En el Saludo al Sol, dos movimientos pueden corresponder a una sola respiración",
+          "explicacion": "Vinyasa significa un movimiento sincronizado con una respiración completa (inhalación o exhalación)",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el propósito principal del Saludo al Sol al inicio de la práctica?",
+          "respuesta": "Preparar el cuerpo, calentarlo, activar digestión y sincronizar movimiento con respiración",
+          "explicacion": "El Saludo al Sol es calentamiento que aclimata el cuerpo y establece base energética para asanas"
+        }
+      ]
+    },
+    {
+      "id": "2.11",
+      "chapter": 2,
+      "title": "Acción Balanceada",
+      "ideaCentral": "Balance dinámico de fuerzas complementarias crea libertad, flujo pránico y revelación.",
+      "explicacion": [
+        "Ninguna acción es mutuamente exclusiva; todo tiene complemento",
+        "Balance = intercambio dinámico entre tomar y dar",
+        "Balance no es estático; es movimiento constante",
+        "Balance lleva a libertad de prana y dolor",
+        "El Medio: lugar óptimo de balance y revelación"
+      ],
+      "claves": [
+        "Acción balanceada: complementarios contrarios en equilibrio",
+        "Purna: desempeñar a plenitud en momento dado",
+        "El Borde: transformación cuántica ocurre aquí"
+      ],
+      "conceptos": [
+        {
+          "termino": "Acción balanceada",
+          "definicion": "Balance dinámico de fuerzas complementarias que crea libertad y flujo pránico"
+        },
+        {
+          "termino": "Purna",
+          "definicion": "Plenitud: expresar postura completamente y de forma apropiada para situación"
+        },
+        {
+          "termino": "El Medio",
+          "definicion": "Espacio de balance donde ocurre transformación y revelación"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Identifica pares de fuerzas opuestas en cada postura",
+          "Cultiva balance activo: presión descendente + elevación",
+          "Busca El Medio entre extremos de compresión y extensión",
+          "Desempeña postura a plenitud (purna) sin forzar",
+          "Permitir transformación en El Borde"
+        ],
+        "comoSeUsa": "El balance de acciones crea libertad física, mental y espiritual en todas las asanas"
+      },
+      "erroresComunes": [
+        "Enfatizar solo una acción sin su complementaria",
+        "Forzar límites en lugar de encontrar El Borde",
+        "Desempeñar postura sin plenitud (purna)",
+        "Confundir balance estático con dinámico",
+        "Ignorar la transformación que ocurre en El Medio"
+      ],
+      "ayudaMemoria": "BALANCE DINÁMICO = Complementarios Contrarios en Equilibrio Creativo",
+      "microRutina": {
+        "duracionMin": 4,
+        "pasos": [
+          "En tadasana, presiona pies hacia tierra (acción descendente)",
+          "Simultáneamente, siente coronilla elevándose (acción ascendente)",
+          "Vacía corazón para recibir gracia (soltar)",
+          "Llena corazón con intención (recibir)",
+          "Encuentra El Medio entre esfuerzo y rendimiento",
+          "Observa transformación sutil que ocurre allí"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Qué es El Medio en el contexto de Acción Balanceada?",
+          "opciones": [
+            "El promedio entre dos posturas",
+            "Espacio de balance donde ocurre transformación",
+            "La postura más fácil",
+            "El punto más profundo de la extensión"
+          ],
+          "explicacion": "El Medio es el lugar óptimo de balance entre fuerzas complementarias donde ocurre revelación",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Balance significa estar completamente estático sin movimiento",
+          "explicacion": "Balance es un intercambio dinámico constante entre tomar y dar, no una posición estática",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo se relacionan Purna y El Borde con la acción balanceada?",
+          "respuesta": "Purna es desempeñar la postura a plenitud; El Borde es límite de capacidad donde ocurre transformación cuántica",
+          "explicacion": "Ambos conceptos trabajan juntos para crear libertad: purna es cómo se desempeña, El Borde es dónde ocurre la transformación"
+        }
+      ]
+    },
+    {
+      "id": "2.12",
+      "chapter": 2,
+      "title": "Posturas para fortalecer el abdomen",
+      "ideaCentral": "Secuencia progresiva de asanas que fortalecen core, abdomen y estabilidad central.",
+      "explicacion": [
+        "Navasana: bote, trabajo de abdomen completo",
+        "Navasana con torsiones: enfoque en oblicuos",
+        "Ardha Navasana: media barca, variación más accesible",
+        "Plataforma (tabla): estabilidad muscular avanzada",
+        "Vashistasana: asana lateral, equilibrio + fuerza"
+      ],
+      "claves": [
+        "Navasana: postura principal para core",
+        "Progresión: ardha navasana → navasana → variaciones",
+        "Respiración ujjayi mantiene core engaged"
+      ],
+      "conceptos": [
+        {
+          "termino": "Navasana",
+          "definicion": "Postura del bote que fortalece abdomen, psoas y flexores de cadera"
+        },
+        {
+          "termino": "Ardha Navasana",
+          "definicion": "Media barca: variación accesible de navasana para principiantes"
+        },
+        {
+          "termino": "Uddiyana Bandha",
+          "definicion": "Contracción abdominal que estabiliza core en posturas de fuerza"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Comienza con ardha navasana: espalda en suelo, piernas elevadas",
+          "Progresa a navasana: torso y piernas elevados",
+          "Añade torsiones para trabajar oblicuos",
+          "Practica plataforma para fuerza de brazos + core",
+          "Integra vashistasana para equilibrio lateral"
+        ],
+        "comoSeUsa": "Estas posturas fortalecen abdomen profundo y son base para asanas más avanzadas y dinámicas"
+      },
+      "erroresComunes": [
+        "Permitir que espalda redondee en navasana",
+        "Cuelga cabeza en lugar de mantenerla alineada",
+        "No activar uddiyana bandha durante posturas",
+        "Progresar a navasana sin dominar ardha navasana",
+        "Olvidar la respiración en posturas de fuerza"
+      ],
+      "ayudaMemoria": "CORE PROGRESSION: Ardha Navasana (fácil) → Navasana (media) → Tabla → Vashistasana (avanzada)",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Acostado boca arriba, piernas extendidas",
+          "Practica ardha navasana: levanta torso y piernas solo parcialmente",
+          "Sostén 5-8 respiraciones ujjayi, relaja",
+          "Repite 2-3 rondas de ardha navasana",
+          "Progresa a navasana: levanta torso y piernas más",
+          "Brazos extendidos paralelos a piernas",
+          "Mantén 3-5 respiraciones ujjayi"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la postura principal del Krama para fortalecer abdomen?",
+          "opciones": [
+            "Tabla",
+            "Navasana",
+            "Uttanasana",
+            "Plank lateral"
+          ],
+          "explicacion": "Navasana (postura del bote) es la asana principal para fortalecer abdomen en el método Krama",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Ardha navasana es una progresión más avanzada que navasana",
+          "explicacion": "Ardha navasana es la versión más accesible para principiantes; navasana es más avanzada",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál bandha es especialmente importante durante posturas de fortalecimiento abdominal?",
+          "respuesta": "Uddiyana bandha",
+          "explicacion": "Uddiyana bandha es la contracción abdominal que estabiliza el core durante posturas de fuerza"
+        }
+      ]
+    },
+    {
+      "id": "2.13",
+      "chapter": 2,
+      "title": "Ajustes Manuales",
+      "ideaCentral": "Técnicas de asistencia física: sensibilidad, estabilidad, ajuste para mejorar alineamiento.",
+      "explicacion": [
+        "Posturas de pie: revisar fundamento de pies, estabilizar caderas",
+        "Pierna trasera: rotación interna; pierna frontal: rotación externa",
+        "Observar expansión orgánica desde punto focal",
+        "Posturas sentadas: enraizar caderas, crear espacio articular",
+        "Torsiones: estabilizar, crear elongación bilateral"
+      ],
+      "claves": [
+        "Sensibilidad + Estabilidad + Ajuste = ecuación correcta",
+        "Cuadrar caderas: rotaciones internas/externas específicas",
+        "Profesor sostiene; estudiante resiste para activar"
+      ],
+      "conceptos": [
+        {
+          "termino": "Ajuste manual",
+          "definicion": "Asistencia física que mejora alineamiento y profundidad en asana"
+        },
+        {
+          "termino": "Sensibilidad",
+          "definicion": "Percepción del profesor sobre cuerpo y límites del estudiante"
+        },
+        {
+          "termino": "Estabilidad",
+          "definicion": "Establecimiento firme antes de hacer ajuste profundo"
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Para posturas de pie: revisar cuatro esquinas de pies",
+          "Estabiliza caderas usando energía muscular desde periferia",
+          "En posturas sentadas: enraiza primero, luego abre",
+          "Para torsiones: estabiliza caderas, crea espacio",
+          "En inversiones: sostén pierna trasera, estudiante resiste"
+        ],
+        "comoSeUsa": "Ajustes manuales deepan la práctica cuando profesor es sensible, estable y apropiado"
+      },
+      "erroresComunes": [
+        "Forzar ajuste sin establecer sensibilidad",
+        "No estabilizar antes de ajustar",
+        "Hacer ajuste profundo sin permiso verbal o no-verbal",
+        "Ignorar resistencia o malestar del estudiante",
+        "Ajustar sin conocer limitaciones individuales"
+      ],
+      "ayudaMemoria": "AJUSTES: Sensibilidad (percibir) → Estabilidad (establecer) → Ajuste (mejorar)",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Estudiante en tadasana; profesor observa alineamiento",
+          "Profesor coloca manos gentilmente en caderas del estudiante",
+          "Siente la estabilidad antes de hacer movimiento",
+          "Aplica rotación interna suave en pierna trasera (si en asimetría)",
+          "Observa como cuerpo responde sin forzar",
+          "Hace ajuste pequeño, espera respuesta",
+          "Retira las manos lentamente manteniendo contacto"
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el primer paso correcto para hacer un ajuste manual en posturas de pie?",
+          "opciones": [
+            "Profundizar la postura inmediatamente",
+            "Revisar el fundamento de los pies",
+            "Cambiar la posición de las caderas",
+            "Corregir la alineación de la cabeza"
+          ],
+          "explicacion": "El fundamento seguro es la base; solo después se procesan ajustes en caderas y otras áreas",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "El profesor debe forzar el ajuste para ser efectivo",
+          "explicacion": "Los ajustes suaves y sensibles son más efectivos que forzar; la sensibilidad es primordial",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué el profesor debe establecer estabilidad antes de hacer un ajuste profundo?",
+          "respuesta": "Para asegurar seguridad, permitir que el estudiante resista contra el ajuste, y crear base firme para beneficio",
+          "explicacion": "La estabilidad permite que el ajuste sea seguro y efectivo, facilitando resistencia positiva del estudiante"
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "chapter": 3,
+      "title": "Nadis",
+      "ideaCentral": "Canales sutiles de energía que llevan prana por el cuerpo.",
+      "explicacion": [
+        "Del kanda (bulbo) parten 72,000 nadis.",
+        "Ida (izq): lunar, femenino, parasimpático.",
+        "Pingala (der): solar, masculino, simpático.",
+        "Sushumna (centro): canal principal de kundalini.",
+        "Kanda ubicado 2 dedos arriba del ano."
+      ],
+      "claves": [
+        "Kanda: raíz de todos los nadis",
+        "Ida-Pingala: equilibrio lunar-solar",
+        "Sushumna: despertar espiritual"
+      ],
+      "conceptos": [
+        {
+          "termino": "Nadi",
+          "definicion": "Canal sutil de prana vibración energética."
+        },
+        {
+          "termino": "Ida Nadi",
+          "definicion": "Energía lunar: intuición, creatividad, emocional."
+        },
+        {
+          "termino": "Pingala Nadi",
+          "definicion": "Energía solar: mente racional, fuerza, aprendizaje."
+        },
+        {
+          "termino": "Sushumna Nadi",
+          "definicion": "Canal central donde kundalini sube."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Respiración Nadi Shodhana: alterna fosas nasales para balance.",
+          "Observa respiración en fosa izquierda (Ida) vs derecha (Pingala).",
+          "Practica enfoque en sushumna durante meditación."
+        ],
+        "comoSeUsa": "Los nadis se limpian con pranayama consciente. Ida (introspección), Pingala (acción), Sushumna (unificación)."
+      },
+      "erroresComunes": [
+        "Pensar nadis son nervios físicos (son energéticos).",
+        "Forzar kundalini sin preparación.",
+        "No equilibrar Ida-Pingala en práctica."
+      ],
+      "ayudaMemoria": "IPK: Ida (Izquierda), Pingala (Puerta derecha), kundalini (Kanda).",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate en meditación.",
+          "Cierra fosa nasal derecha, inhala izquierda lentamente.",
+          "Cambia: cierra izquierda, inhala derecha.",
+          "Repite 10 rondas alternadas.",
+          "Finaliza en silencio, observa sensaciones."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos nadis parten del kanda?",
+          "opciones": [
+            "7",
+            "72",
+            "72.000",
+            "720.000"
+          ],
+          "explicacion": "El kanda es la raíz de todos los nadis (72.000).",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Ida Nadi representa la energía solar y la mente racional.",
+          "explicacion": "Ida es lunar (femenino). Pingala es solar (masculino).",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué órgano físico corresponde al kanda?",
+          "respuesta": "Cauda equina (terminación del nervio).",
+          "explicacion": "En el cuerpo astral kanda, en físico es cauda equina."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo se relaciona Ida con el parasimpático?",
+          "respuesta": "Ida activa el lado parasimpático (descanso, intuición).",
+          "explicacion": "Ida fluye izq, representa función parasimpática y creativa."
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "chapter": 3,
+      "title": "Sistema pránico",
+      "ideaCentral": "Prana es la energía vital que anima cuerpo, mente y células.",
+      "explicacion": [
+        "Shakti: energía creativa universal en múltiples frecuencias.",
+        "Prana: forma de Shakti en cuerpo/mente.",
+        "Kundalini: forma condensada extremadamente potente de Shakti.",
+        "Prana pulsa cada célula, órgano, glándula.",
+        "Prana coordina funciones corporales y estados mentales."
+      ],
+      "claves": [
+        "Prana: electromagnetismo; Kundalini: energía nuclear",
+        "Prana = vitalidad + coordinación + conciencia",
+        "Flujo pránico estable = mente tranquila"
+      ],
+      "conceptos": [
+        {
+          "termino": "Shakti",
+          "definicion": "Energía creativa universal de múltiples frecuencias."
+        },
+        {
+          "termino": "Prana",
+          "definicion": "Fuerza vital que penetra células y coordina funciones."
+        },
+        {
+          "termino": "Kundalini",
+          "definicion": "Forma extremadamente potente y concentrada de Shakti."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Inhala profundamente: siente entrada de prana.",
+          "Exhala: imagina prana fluyendo por cuerpo.",
+          "Observa dónde sientes energía más densa."
+        ],
+        "comoSeUsa": "Pranayama dirige prana consciente. Meditación en órganos/glándulas amplifica sensación."
+      },
+      "erroresComunes": [
+        "Confundir prana con oxígeno (prana es energía).",
+        "Forzar kundalini sin guía.",
+        "Ignorar que mente depende de flujo pránico."
+      ],
+      "ayudaMemoria": "SPK: Shakti (suprema), Prana (normal), Kundalini (extrema).",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "Siéntate derecho.",
+          "Inhala contando 4, visualiza luz dorada.",
+          "Exhala contando 4, imagina luz por espina.",
+          "Repite 5 rondas lentamente.",
+          "Observa vitalidad aumentada."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué es prana?",
+          "opciones": [
+            "Aire que respiramos",
+            "Fuerza vital que anima el cuerpo",
+            "Tipo de meditación",
+            "Postura de yoga"
+          ],
+          "explicacion": "Prana penetra y pulsa cada célula.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Kundalini y Prana son lo mismo.",
+          "explicacion": "Kundalini es forma extrema de Shakti; prana es forma normal en cuerpo.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es la relación entre prana y mente?",
+          "respuesta": "Prana proporciona percepción, sensaciones, sentimientos, pensamientos, emociones.",
+          "explicacion": "Flujo pránico constante aquieta y afirma la mente."
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "chapter": 3,
+      "title": "Anatomía Sutil del Cuerpo",
+      "ideaCentral": "Cuerpo formado por 5 capas (koshas) de conciencia cada vez más sutiles.",
+      "explicacion": [
+        "Annamaya: cuerpo físico (comida).",
+        "Pranamaya: cuerpo vital-energético.",
+        "Manomaya: cuerpo mental/emocional.",
+        "Vignanamaya: cuerpo de sabiduría/intuición.",
+        "Anandamaya: cuerpo de dicha/bienaventuranza."
+      ],
+      "claves": [
+        "Koshas = capas de manifestación divina",
+        "De grosero a sutil: comida → energía → mente → sabiduría → dicha",
+        "Yoga es viaje por koshas hacia verdadero yo"
+      ],
+      "conceptos": [
+        {
+          "termino": "Kosha",
+          "definicion": "Envoltura o capa; nivel de conciencia."
+        },
+        {
+          "termino": "Annamaya Kosha",
+          "definicion": "Cuerpo físico formado de comida, aire, agua."
+        },
+        {
+          "termino": "Pranamaya Kosha",
+          "definicion": "Cuerpo de energía vital que anima el físico."
+        },
+        {
+          "termino": "Manomaya Kosha",
+          "definicion": "Cuerpo mental y emocional."
+        },
+        {
+          "termino": "Vignanamaya Kosha",
+          "definicion": "Cuerpo de sabiduría, intuición, discriminación."
+        },
+        {
+          "termino": "Anandamaya Kosha",
+          "definicion": "Cuerpo de dicha y bienaventuranza."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Centra en cuerpo físico (Annamaya) durante asana.",
+          "Siente energía (Pranamaya) en pranayama.",
+          "Observa mente (Manomaya) en meditación.",
+          "Percibe intuición (Vignanamaya) en silencio profundo."
+        ],
+        "comoSeUsa": "Práctica completa trabaja todas koshas de afuera hacia adentro."
+      },
+      "erroresComunes": [
+        "Pensar koshas son separadas (son interdependientes).",
+        "Ignorar cuerpo físico al buscar lo sutil.",
+        "Creer yoga solo es mental/espiritual."
+      ],
+      "ayudaMemoria": "APVAA: Annamaya, Pranamaya, manomaya, vignanamaya, Anandamaya (comida→dicha).",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Acuéstate supino 2 min: siente cuerpo físico.",
+          "De pie 1 min: siente flujo energético.",
+          "Siéntate: observa emociones mentales.",
+          "Cierra ojos: percibe intuición interior.",
+          "Silencio 1 min: abierto a dicha."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas koshas existen?",
+          "opciones": [
+            "2",
+            "3",
+            "5",
+            "7"
+          ],
+          "explicacion": "Annamaya, Pranamaya, Manomaya, Vignanamaya, Anandamaya.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Annamaya Kosha es solo cuerpo físico.",
+          "explicacion": "Se alimenta de comida, aire, agua y pranas sutiles.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué representa Vignanamaya Kosha?",
+          "respuesta": "Cuerpo de sabiduría, intuición, poder de discriminación.",
+          "explicacion": "Vignanamaya es más sutil que mente; acceso a intuición."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo el yoga facilita viaje por koshas?",
+          "respuesta": "Práctica gradual (asana→pranayama→meditación) atraviesa grosero a sutil.",
+          "explicacion": "Autorrealización es unión con conciencia divina a través koshas."
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "chapter": 3,
+      "title": "Pranayama",
+      "ideaCentral": "Control consciente de respiración para dirigir energía vital.",
+      "explicacion": [
+        "Inhalación, exhalación, retención: tres fases críticas.",
+        "Ujjayi: respiración victoriosa diafragmática.",
+        "Llena abdomen bajo, luego costillas, luego pecho.",
+        "Cierra glotis creando sonido de océano.",
+        "Aumenta oxigenación y calor interno corporal."
+      ],
+      "claves": [
+        "Cada fase respiration (inhala-exhala-retención) dirige prana",
+        "Ujjayi = diafragmático + sonido océano",
+        "Pranayama sincroniza cuerpo-mente-espíritu"
+      ],
+      "conceptos": [
+        {
+          "termino": "Pranayama",
+          "definicion": "Control-expansión de prana mediante respiración."
+        },
+        {
+          "termino": "Ujjayi",
+          "definicion": "Respiración victoriosa con glotis cerrada, sonido océano."
+        },
+        {
+          "termino": "Rechaka",
+          "definicion": "Exhalación, expulsión de aire."
+        },
+        {
+          "termino": "Antara/Puraka",
+          "definicion": "Inhalación, inspiración, introducir aire."
+        },
+        {
+          "termino": "Kumbaka",
+          "definicion": "Retención de respiración (inhalada o exhalada)."
+        },
+        {
+          "termino": "Vishnu Mudra",
+          "definicion": "Postura mano (meñique, anular, pulgar afuera)."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Ujjayi: suaviza respiración cerrando glotis levemente.",
+          "Inhala 4 cuentas abdomen, luego costillas, luego pecho.",
+          "Exhala invertido: pecho, costillas, abdomen.",
+          "Sincroniza movimiento con respiración en asana.",
+          "Usa Vishnu Mudra para Nadi Shodhana o pranayamas."
+        ],
+        "comoSeUsa": "Durante asana: respira Ujjayi sincrónicamente. En pranayama: dirige prana a canales específicos."
+      },
+      "erroresComunes": [
+        "Forzar retención sin práctica previa.",
+        "Respirar solo pecho (no diafragmático).",
+        "Ignorar sincronía respiración-movimiento.",
+        "Practicar sin espacio limpio."
+      ],
+      "ayudaMemoria": "RAK-U: Rechaka (exhala), Antara (inhala), Kumbaka (retén), Ujjayi (victoria).",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate erguido, mano Vishnu Mudra derecha.",
+          "Cierra fosa derecha, inhala izquierda lentamente (4 cuentas).",
+          "Cierra ambas, retén (2 cuentas).",
+          "Abre derecha, exhala (4 cuentas).",
+          "Repite 5 rondas, luego invierte lado."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué es Ujjayi?",
+          "opciones": [
+            "Postura de pie",
+            "Respiración victoriosa diafragmática",
+            "Meditación",
+            "Tipo de bandha"
+          ],
+          "explicacion": "Ujjayi cierra glotis, crea sonido océano, aumenta oxigenación.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "En Ujjayi se respira solo en el pecho.",
+          "explicacion": "Ujjayi es diafragmática: primero abdomen, luego costillas, luego pecho.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es el propósito de sincronizar respiración con movimiento?",
+          "respuesta": "Crear vinyasa (sistema movimiento-respiración unificado).",
+          "explicacion": "Sincronía une cuerpo, mente y espíritu en práctica."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo Kumbaka (retención) afecta prana?",
+          "respuesta": "Bloquea prana en áreas específicas para acumular y dirigir energía.",
+          "explicacion": "Retención amplifica efectos de pranayama en canales energéticos."
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "chapter": 3,
+      "title": "Las Bandhas",
+      "ideaCentral": "Bloqueos energéticos que redirigen prana hacia Sushumna.",
+      "explicacion": [
+        "Bandha = sostener, tirar, bloquear prana en áreas.",
+        "Mula: raíz pélvica, Brahma Granthi (primer nudo).",
+        "Uddiyana: ombligo, Vishnu Granthi (segundo nudo).",
+        "Jalandhara: garganta, Rudra Granthi (tercer nudo).",
+        "Maha: tres bandhas juntos, despertar total."
+      ],
+      "claves": [
+        "Tres nudos psíquicos (Granthi) = bloqueos de energía",
+        "Bandhas se practican individualmente, luego integrados",
+        "Despiertan facultades psíquicas y prácticas avanzadas"
+      ],
+      "conceptos": [
+        {
+          "termino": "Bandha",
+          "definicion": "Bloqueo energético que redirige prana a Sushumna."
+        },
+        {
+          "termino": "Mula Bandha",
+          "definicion": "Contracción músculos pubocoxígeo (perineo)."
+        },
+        {
+          "termino": "Uddiyana Bandha",
+          "definicion": "Llevar ombligo hacia espina dorsal."
+        },
+        {
+          "termino": "Jalandhara Bandha",
+          "definicion": "Activar circuitos hombro-cráneo llevando barbilla."
+        },
+        {
+          "termino": "Brahma Granthi",
+          "definicion": "Primer nudo psíquico (Muladhara-Svadhistana)."
+        },
+        {
+          "termino": "Maha Bandha",
+          "definicion": "Integración de tres bandhas simultáneamente."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Mula: contrae músculos perineo como retener orina.",
+          "Uddiyana: exhala profundo, tira ombligo hacia espina.",
+          "Jalandhara: baja barbilla levemente, alarga nuca.",
+          "Practica Mula en posturas de pie.",
+          "Integra en Pranayama después dominar individual."
+        ],
+        "comoSeUsa": "Mula durante meditación, Uddiyana en extensiones, Jalandhara en inversiones."
+      },
+      "erroresComunes": [
+        "Practicar todos juntos sin dominar primero.",
+        "Tensar demasiado (debe ser sutiles contracción).",
+        "Olvidar que despiertan facultades psíquicas."
+      ],
+      "ayudaMemoria": "MUJ-B: Mula (raíz), Uddiyana (ombligo), Jalandhara (garganta), los Brahma.",
+      "microRutina": {
+        "duracionMin": 4,
+        "pasos": [
+          "Siéntate, relaja. Contrae perineo suavemente 3 seg.",
+          "Relaja 1 seg. Repite 5 veces.",
+          "Exhala, tira ombligo hacia espina, retén 3 seg.",
+          "Inhala, relaja. Repite 5 veces.",
+          "Juntos: Mula+Uddiyana simultáneamente x3."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos bandhas principales existen?",
+          "opciones": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "explicacion": "Mula, Uddiyana, Jalandhara, Maha (los tres juntos).",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Jalandhara Bandha se practica primero antes de Mula.",
+          "explicacion": "Se practican individualmente, orden no es crítico.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Dónde se localiza Uddiyana Bandha?",
+          "respuesta": "Ombligo, llevando energía hacia espina dorsal.",
+          "explicacion": "Activa Vishnu Granthi (segundo nudo psíquico)."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué los Granthi (nudos) se llaman 'bloqueos'?",
+          "respuesta": "Porque kundalini encuentra resistencia; bandhas los desbloquean progresivamente.",
+          "explicacion": "Cada nudo representa etapa donde conciencia-energía se interaccionan."
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "chapter": 3,
+      "title": "Las Doshas",
+      "ideaCentral": "Tres principios (Vata, Pitta, Kapha) que gobiernan funciones cuerpo.",
+      "explicacion": [
+        "Vata: movimiento, viento, rápido, frío, seco.",
+        "Pitta: metabolismo, fuego, caliente, intenso.",
+        "Kapha: estructura, agua-tierra, lento, estable, frío.",
+        "Individuo nace con balance natural (prakriti).",
+        "Desequilibrio actual (vikriti) causa enfermedad."
+      ],
+      "claves": [
+        "Vata = movimiento; Pitta = fuego; Kapha = estructura",
+        "Cada persona dominancia una o más dosha",
+        "Yoga equilibra doshas personalizadas según constitución"
+      ],
+      "conceptos": [
+        {
+          "termino": "Vata",
+          "definicion": "Principio movimiento: viento, seco, rápido, frío."
+        },
+        {
+          "termino": "Pitta",
+          "definicion": "Principio metabolismo: fuego, caliente, intenso."
+        },
+        {
+          "termino": "Kapha",
+          "definicion": "Principio estructura: agua-tierra, lento, estable."
+        },
+        {
+          "termino": "Dosha",
+          "definicion": "Principio constitucional mente-cuerpo de Ayurveda."
+        },
+        {
+          "termino": "Prakriti",
+          "definicion": "Balance natural innato de doshas."
+        },
+        {
+          "termino": "Vikriti",
+          "definicion": "Desequilibrio actual de doshas."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Identifica tu dosha dominante (cuestionario Ayurveda).",
+          "Vata: practica posturas estables, respiración lenta.",
+          "Pitta: enfatiza enfriamiento, flexiones, meditación.",
+          "Kapha: practica dinámico, calor, energizante.",
+          "Ajusta yoga según tu constitución actual."
+        ],
+        "comoSeUsa": "Yoga personalizado por dosha es más efectivo. Vata necesita grounding, Pitta enfriamiento, Kapha movimiento."
+      },
+      "erroresComunes": [
+        "Aplicar misma práctica para todos (ignora constitución).",
+        "Confundir Prakriti (innato) con Vikriti (desequilibrio).",
+        "No reconocer desequilibrio puede crear enfermedad."
+      ],
+      "ayudaMemoria": "VPK: Vata (viento-movimiento), Pitta (pitta-fuego), Kapha (agua-estructura).",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "Identifica tu tendencia: Vata/Pitta/Kapha.",
+          "Si Vata: Tadasana 1 min (estabilidad).",
+          "Si Pitta: Flexión adelante 1 min (enfriamiento).",
+          "Si Kapha: Saludos sol 1 min (dinamismo).",
+          "Termina meditación acorde dosha."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántas doshas principales existen?",
+          "opciones": [
+            "2",
+            "3",
+            "5",
+            "7"
+          ],
+          "explicacion": "Vata, Pitta, Kapha gobiernan cuerpo.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Pitta Dosha es frío y seco.",
+          "explicacion": "Pitta es caliente, fuego, metabolismo.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es diferencia Prakriti y Vikriti?",
+          "respuesta": "Prakriti: balance innato; Vikriti: desequilibrio actual.",
+          "explicacion": "Yoga restaura Vikriti al Prakriti original."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué personalizar yoga según dosha?",
+          "respuesta": "Porque cada constitución necesita diferente equilibrio.",
+          "explicacion": "Vata: grounding; Pitta: enfriamiento; Kapha: movimiento dinámico."
+        }
+      ]
+    },
+    {
+      "id": "3.7",
+      "chapter": 3,
+      "title": "Mudras",
+      "ideaCentral": "Gestos psíquicos que conectan prana individual con universal.",
+      "explicacion": [
+        "Mudra = gesto, actitud, actitud energética.",
+        "Combinan movimiento físico, emoción, percepción.",
+        "Intensifican conciencia, concentración, prana.",
+        "Cinco tipos: manos, cabeza, postura, bandhas, respiración.",
+        "Se practican después dominar asanas-pranayama-bandhas."
+      ],
+      "claves": [
+        "Mudras = gestos psíquicos energía",
+        "Despiertan chakras, kundalini, facultades psíquicas",
+        "Se integran después práctica grosera"
+      ],
+      "conceptos": [
+        {
+          "termino": "Mudra",
+          "definicion": "Gesto que redirige prana e intensifica conciencia."
+        },
+        {
+          "termino": "Hasta Mudra",
+          "definicion": "Mudra de manos; redirige prana emitido por manos."
+        },
+        {
+          "termino": "Mana Mudra",
+          "definicion": "Mudra de cabeza; gestos cefálicos energéticos."
+        },
+        {
+          "termino": "Kaya Mudra",
+          "definicion": "Mudra postural; postura corporal completa."
+        },
+        {
+          "termino": "Bandha Mudra",
+          "definicion": "Mudra de bloqueos energéticos integrados."
+        },
+        {
+          "termino": "Adhara Mudra",
+          "definicion": "Mudra de respiración; sincroniza prana-aliento."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Hasta (manos): pulgar-índice une consciente.",
+          "Practica Chin Mudra (pulgar-índice, otros abiertos).",
+          "Kaya: integra en asana (Virabhadrasana con mudra).",
+          "Combina mudra + pranayama + meditación.",
+          "Requiere conciencia muy sutil de energía."
+        ],
+        "comoSeUsa": "Mudras refinan práctica después dominar fundamentales. Conectan físico-mental-energético."
+      },
+      "erroresComunes": [
+        "Practicar mudras sin fundamento (asana-pranayama).",
+        "Fuerza mudra en lugar de permitir sutileza.",
+        "No tener emoción-actitud en mudra."
+      ],
+      "ayudaMemoria": "HMKBA: hasta, Mana, Kaya, Bandha, Adhara (5 tipos mudra).",
+      "microRutina": {
+        "duracionMin": 4,
+        "pasos": [
+          "Siéntate meditación, manos sobre muslos.",
+          "Chin Mudra izq: pulgar-índice toca, otros abiertos.",
+          "Inhala profundo, siente energía en punta dedos.",
+          "Exhala, visualiza energía sube espina.",
+          "Repite 5 minutos con foco mental."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos tipos de mudras existen?",
+          "opciones": [
+            "2",
+            "3",
+            "5",
+            "7"
+          ],
+          "explicacion": "Hasta, Mana, Kaya, Bandha, Adhara.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Se pueden practicar mudras antes de dominar asana.",
+          "explicacion": "Mudras se practican después asana-pranayama-bandhas.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué es Hasta Mudra?",
+          "respuesta": "Mudra de manos que redirige prana emitido por dedos.",
+          "explicacion": "Conectan corteza motora con tálamo y conciencia."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo mudra despiertas kundalini?",
+          "respuesta": "Combinando mudra+pranayama+bandha sincronizados, dirigen prana a Sushumna.",
+          "explicacion": "Acciones refinadas unifican energía para despertar."
+        }
+      ]
+    },
+    {
+      "id": "3.8",
+      "chapter": 3,
+      "title": "Los Chakras",
+      "ideaCentral": "Siete ruedas energéticas que reciben, asimilan, transmiten Shakti.",
+      "explicacion": [
+        "Son 7 centros energéticos a lo largo de la columna.",
+        "Muladhara (raíz, rojo) y Svadhistana (sexual, naranja).",
+        "Manipura (poder, amarillo) y Anahata (amor, verde).",
+        "Vishuddhi (garganta, azul) y Ajna (tercer ojo, índigo).",
+        "Sahasrara (corona, violeta): iluminación y conciencia."
+      ],
+      "claves": [
+        "7 chakras = 7 frecuencias de conciencia",
+        "Cada uno elemento, color, función, glándula",
+        "Despertar chakras requiere práctica integrada"
+      ],
+      "conceptos": [
+        {
+          "termino": "Chakra",
+          "definicion": "Rueda energética de Shakti en canales sutiles."
+        },
+        {
+          "termino": "Muladhara",
+          "definicion": "Base espina: supervivencia, estabilidad, raíz."
+        },
+        {
+          "termino": "Svadhistana",
+          "definicion": "Caderas-genitales: sexualidad, creatividad, emociones."
+        },
+        {
+          "termino": "Manipura",
+          "definicion": "Ombligo-plexo solar: poder, voluntad, transformación."
+        },
+        {
+          "termino": "Anahata",
+          "definicion": "Corazón: amor, compasión, conexión universal."
+        },
+        {
+          "termino": "Vishuddhi",
+          "definicion": "Garganta: expresión, comunicación, verdad."
+        },
+        {
+          "termino": "Ajna",
+          "definicion": "Centro frente: tercer ojo, intuición, sabiduría."
+        },
+        {
+          "termino": "Sahasrara",
+          "definicion": "Corona: iluminación, conciencia divina."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Muladhara: posturas pie, grounding Tadasana.",
+          "Svadhistana: aperturas cadera, caderas fluidas.",
+          "Manipura: giros, ejercicios abdominales.",
+          "Anahata: extensiones atrás, aperturas pecho.",
+          "Vishuddhi: Jalandhara Bandha, inversiones.",
+          "Ajna: Drishti, meditación entrecejo.",
+          "Sahasrara: meditación corona, OM."
+        ],
+        "comoSeUsa": "Asanas despiertan chakra específico. Pranayama eleva energía. Meditación integra conciencia."
+      },
+      "erroresComunes": [
+        "Forzar despertar chakras sin preparación.",
+        "Activar Ajna-Sahasrara sin estabilizar inferiores.",
+        "Ignorar función emocional-física de chakras."
+      ],
+      "ayudaMemoria": "MSAVAAS: Muladhara, Svadhistana, Manipura, Anahata, Vishuddhi, Ajna, Sahasrara (rojo→violeta).",
+      "microRutina": {
+        "duracionMin": 7,
+        "pasos": [
+          "Muladhara (1 min): Tadasana, visualiza rojo.",
+          "Svadhistana (1 min): caderas círculos, naranja.",
+          "Manipura (1 min): giros suaves, amarillo.",
+          "Anahata (1 min): pecho abierto, verde.",
+          "Vishuddhi (1 min): Ujjayi, azul.",
+          "Ajna (1 min): Drishti entrecejo, índigo.",
+          "Sahasrara (1 min): OM, violeta-blanco."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuántos chakras principales existen?",
+          "opciones": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "explicacion": "Muladhara a Sahasrara.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Anahata es chakra garganta.",
+          "explicacion": "Anahata es corazón. Vishuddhi es garganta.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué elemento representa Manipura Chakra?",
+          "respuesta": "Fuego (Agni).",
+          "explicacion": "Manipura transforma, digiere, metaboliza energía."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué balancear chakras inferiores antes activar superiores?",
+          "respuesta": "Porque kundalini debe encontrar canal limpio-preparado desde raíz.",
+          "explicacion": "Activación apurada de Ajna-Sahasrara causa desequilibrios."
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "chapter": 4,
+      "title": "Mantras",
+      "ideaCentral": "Sonidos sagrados que vibran psicológica y espiritualmente.",
+      "explicacion": [
+        "Mantra: palabra sánscrita, sílabas con poder.",
+        "OM: sonido creación, unidad supremo.",
+        "Om Namah Shivaya: me inclino ante ser divino.",
+        "Om Mani Padme Hum: compasión, joya loto.",
+        "Lokah Samastah Sukhino: felicidad todos seres."
+      ],
+      "claves": [
+        "Mantras = vibración sonora energética",
+        "Repetición crea resonancia espiritual-mental",
+        "Om es mantra más poderoso existente"
+      ],
+      "conceptos": [
+        {
+          "termino": "Mantra",
+          "definicion": "Sonidos, sílabas, palabras con poder psicológico-espiritual."
+        },
+        {
+          "termino": "Om",
+          "definicion": "Sílaba sagrada, sonido creación, unidad suprema."
+        },
+        {
+          "termino": "Om Namah Shivaya",
+          "definicion": "Mantra honra ser divino interior."
+        },
+        {
+          "termino": "Om Mani Padme Hum",
+          "definicion": "Mantra compasión budista, joya loto."
+        },
+        {
+          "termino": "Lokah Samastah Sukhino Bhavantu",
+          "definicion": "Mantra paz: todos seres felices libres."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Canta OM 3-5 minutos diarios.",
+          "Siéntate derecho, respira profundo.",
+          "Inhala, exhala cantando O-M-M.",
+          "Siente vibración en cabeza-corazón.",
+          "Repite mantra silencioso durante meditación."
+        ],
+        "comoSeUsa": "Mantras durante meditación, Pranayama, Savasana. Repetición diaria amplifica vibración."
+      },
+      "erroresComunes": [
+        "Cantar mantra sin intención-devoción.",
+        "Forzar pronunciación si no conoces sánscrito.",
+        "Ignorar que sonido afecta energía cuerpo."
+      ],
+      "ayudaMemoria": "Om-MSH-MPH-LS: mantra principales: Om, Namah Shivaya, Mani Padme Hum, Samastah.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate meditación, columna recta.",
+          "Inhala profundo nariz.",
+          "Exhala cantando O-o-o-M-m-m (3 seg).",
+          "Siéntate en silencio 3 seg, siente vibración.",
+          "Repite 5 rondas, finaliza meditación."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué es un mantra?",
+          "opciones": [
+            "Postura de yoga",
+            "Sonido sagrado con poder psicológico",
+            "Tipo de meditación",
+            "Ejercicio de respiración"
+          ],
+          "explicacion": "Mantras son sílabas-palabras con efecto espiritual.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "bajo",
+          "pregunta": "Om es mantra más poderoso existente.",
+          "explicacion": "Om es símbolo esencial hinduismo, sonido creación.",
+          "correcta": true
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué significa Om Namah Shivaya?",
+          "respuesta": "Me inclino ante ser divino que vive en ti.",
+          "explicacion": "Honra lo divino interno presente en todos."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo vibración mantra afecta conciencia?",
+          "respuesta": "Sonido resuena en chakras, elevando frecuencia energética mental.",
+          "explicacion": "Repetición constante crea resonancia psicológica-espiritual profunda."
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "chapter": 4,
+      "title": "Meditación",
+      "ideaCentral": "Absorber mente en objeto consciencia para claridad, paz, luz.",
+      "explicacion": [
+        "Meditación: mente clara, calma, estable.",
+        "50% relajación + 50% concentración = balance.",
+        "Enfoca en respiración, mantras, visualización.",
+        "Sienta en silencio, alerta, relajado.",
+        "Práctica diaria transforma cuerpo-mente-espíritu."
+      ],
+      "claves": [
+        "Meditación = absorción mente + claridad corazón",
+        "Sin tiempo-espacio, solo presente contemplativo",
+        "Balance relajación-concentración crítico"
+      ],
+      "conceptos": [
+        {
+          "termino": "Meditación",
+          "definicion": "Absorber mente en objeto para claridad, calma, luz."
+        },
+        {
+          "termino": "Dhristi",
+          "definicion": "Punto enfoque visual-mental durante meditación."
+        },
+        {
+          "termino": "Sukhasana",
+          "definicion": "Postura fácil sentada para meditación."
+        },
+        {
+          "termino": "Siddhasana",
+          "definicion": "Postura perfeccionada para meditación profunda."
+        },
+        {
+          "termino": "Padmasana",
+          "definicion": "Postura loto; posición meditativa avanzada."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Elige postura: Sukhasana, Siddhasana, Padmasana.",
+          "Siéntate derecho, columna alineada vertical.",
+          "Cierra ojos, enfoca entre cejas (Dhristi).",
+          "Respira Ujjayi lento, suave, constante.",
+          "Mantén atención en respiración, mantra, o visualización.",
+          "Comienza 5-10 min, aumenta gradualmente."
+        ],
+        "comoSeUsa": "Meditación diaria es agente transformación. Puede practicarse mañana/noche. Aumenta capacidad concentración-percepción."
+      },
+      "erroresComunes": [
+        "Luchar contra pensamientos (observar sin juzgar).",
+        "Esperar perfección (práctica gradual).",
+        "Practicar postura incómoda (genera distracción).",
+        "Demasiado énfasis concentración (permite relajación)."
+      ],
+      "ayudaMemoria": "RCP-U: Relajación 50%, Concentración 50%, Postura erecta, Ujjayi suave.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Siéntate Sukhasana, derecho, manos sobre muslos.",
+          "Cierra ojos suavemente.",
+          "Inhala-exhala Ujjayi 5 veces.",
+          "Enfoca entre cejas, repite OM mentalmente (3 min).",
+          "Observa silencio interior 1 min, luego abre ojos."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es balance correcto meditación?",
+          "opciones": [
+            "100% concentración",
+            "100% relajación",
+            "50% relajación + 50% concentración",
+            "70% concentración + 30% relajación"
+          ],
+          "explicacion": "Balance permite mente clara sin tensión.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "En meditación debe detener todos pensamientos.",
+          "explicacion": "Observa pensamientos sin juzgar, sin luchar.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es beneficio meditación diaria?",
+          "respuesta": "Transforma cuerpo, mente, espíritu; claridad, paz, luz interior.",
+          "explicacion": "Práctica regular produce cambios profundos conciencia."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo meditación afecta tiempo-espacio?",
+          "respuesta": "Mente entra estado donde no existe tiempo-espacio, solo contemplación presente.",
+          "explicacion": "Estado meditativo trasciende dimensiones normales percepción."
+        }
+      ]
+    },
+    {
+      "id": "5.1",
+      "chapter": 5,
+      "title": "Yoga Terapéutico",
+      "ideaCentral": "Alineamiento óptimo previene lesiones y restaura salud.",
+      "explicacion": [
+        "Buena terapia = buen alineamiento.",
+        "PUA (Principios Universales Alineamiento) previenen lesiones.",
+        "Patrón óptimo: diseño maestro potencial cuerpo.",
+        "Cuerpo energético sutil moldea físico.",
+        "Alineamiento mejora circulación prana-sangre-fluidos."
+      ],
+      "claves": [
+        "Patrón óptimo = alineamiento ideal cada posición",
+        "PUA = herramienta terapéutica más efectiva",
+        "Energía moldea físico, no al revés"
+      ],
+      "conceptos": [
+        {
+          "termino": "Yoga Terapéutico",
+          "definicion": "Aplicación PUA previene lesiones, restaura salud."
+        },
+        {
+          "termino": "Patrón Óptimo",
+          "definicion": "Doble etéreo energético que moldea cuerpo físico."
+        },
+        {
+          "termino": "PUA",
+          "definicion": "Principios Universales Alineamiento aplicables cualquier asana."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Establece base: pies-manos cuatro esquinas.",
+          "Alinea desde centro hacia periferia.",
+          "Integración muscular antes expansión orgánica.",
+          "Espiral interna precede espiral externa.",
+          "Verifica alineamiento cuello-cabeza neutral."
+        ],
+        "comoSeUsa": "PUA se aplica cada asana. Estudiantes conectan yoga inicialmente mediante terapia. Previene dolor-lesiones crónicas."
+      },
+      "erroresComunes": [
+        "Ignorar alineamiento (causa lesión).",
+        "Forzar postura sin base sólida.",
+        "Practicar sin conciencia energética-estructural.",
+        "Avanzar demasiado rápido en profundidad."
+      ],
+      "ayudaMemoria": "BASE-ALINEA: Base sólida, Alineamiento PUA, Sutil energía, Espirales balanceadas.",
+      "microRutina": {
+        "duracionMin": 5,
+        "pasos": [
+          "Tadasana: pies 4 esquinas (talón, meñique, pulgar, índice).",
+          "Activa energía muscular: piernas firmes hacia periferia.",
+          "Abre energía orgánica: siente expansión interior.",
+          "Alarga columna, abre pecho, neutral cabeza.",
+          "Siente alineamiento óptimo 2 minutos."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué es Yoga Terapéutico?",
+          "opciones": [
+            "Yoga para depresión",
+            "Yoga para lesiones",
+            "Alineamiento óptimo previene lesiones",
+            "Yoga médico"
+          ],
+          "explicacion": "Buena terapia = aplicación PUA correcta.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Cuerpo físico moldea patrón energético.",
+          "explicacion": "Patrón energético moldea cuerpo físico.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuáles son 3 beneficios alineamiento óptimo?",
+          "respuesta": "Flujo prana óptimo, circulación sangre-fluidos, salud estructural.",
+          "explicacion": "Alineamiento afecta tres esferas: espiritual, mental, física."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo PUA cambia relación cuerpo-lesión?",
+          "respuesta": "Alineamiento correcto elimina compensaciones biomecánicas que causan dolor.",
+          "explicacion": "Terapia yoga es prevención-curación mediante estructura óptima."
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "chapter": 5,
+      "title": "Temas de salud",
+      "ideaCentral": "Yoga adaptado a condiciones salud específicas requiere cuidado.",
+      "explicacion": [
+        "Derivar a médico si problema desconocido.",
+        "Menstruación: evita inversiones, agotadoras.",
+        "Amenorrea: inversiones, aperturas cadera.",
+        "PMS: equilibra Ujjayi, aperturas, relajación.",
+        "Corazón: aperturas hombro, extensiones pasivas."
+      ],
+      "claves": [
+        "Yoga terapia requiere diagnóstico médico primero",
+        "Condiciones específicas = prácticas adaptadas",
+        "Profesional debe conocer limitaciones individuales"
+      ],
+      "conceptos": [
+        {
+          "termino": "Yoga Terapéutico",
+          "definicion": "Adaptación yoga a condiciones salud específicas."
+        },
+        {
+          "termino": "Amenorrea",
+          "definicion": "Ausencia menstruación; requ inversiones, aperturas."
+        },
+        {
+          "termino": "Síndrome Premenstrual",
+          "definicion": "Desequilibrio hormonal; requi Ujjayi, relajación, flexiones."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Menstruación: posturas restaurativas, flexiones adelante.",
+          "Amenorrea: inversiones, aperturas cadera profundas.",
+          "PMS: Ujjayi regular, extensiones pasivas, meditación.",
+          "Corazón: aperturas pecho, respiración equilibrada.",
+          "Consulta siempre profesional para condición específica."
+        ],
+        "comoSeUsa": "Adaptación yoga a salud individual es deber ético profesor. Previene complicaciones, mejora recuperación."
+      },
+      "erroresComunes": [
+        "Ignorar condición salud específica de estudiante.",
+        "Misma práctica para todos sin adaptar.",
+        "No derivar a médico cuando dudoso.",
+        "Practicar sin conocimiento modificaciones."
+      ],
+      "ayudaMemoria": "MEN-CARD: Menstruación evita inversiones, Amenorrea requiere, PMS balanceo, Corazón aperturas.",
+      "microRutina": {
+        "duracionMin": 4,
+        "pasos": [
+          "Si menstruación: Baddha Konasana 2 min (abierta cadera).",
+          "Flexión adelante sentada 1 min (presiona útero).",
+          "Paschimottanasana 1 min (relajación).",
+          "Finaliza meditación 1 min.",
+          "Nota: evita inversiones totalmente."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué debe hacer profesor si alumna menstruando?",
+          "opciones": [
+            "Práctica normal completa",
+            "Evitar inversiones, agotadoras",
+            "Solo meditación",
+            "No puede venir clase"
+          ],
+          "explicacion": "Inversiones interrumpen flujo menstrual.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Amenorrea se trata con inversiones profundas.",
+          "explicacion": "Inversiones, aperturas cadera restauran ciclo menstrual.",
+          "correcta": true
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es primer paso yoga terapéutico para salud?",
+          "respuesta": "Consultar médico para diagnóstico.",
+          "explicacion": "Si problema serio, pueden requerir tratamiento además yoga."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué diferentes condiciones requieren prácticas específicas?",
+          "respuesta": "Porque cada condición afecta cuerpo diferente; yoga debe balancear esa específica función.",
+          "explicacion": "Ética profesional = adaptar, no generalizar."
+        }
+      ]
+    },
+    {
+      "id": "6.1",
+      "chapter": 6,
+      "title": "El arte y la habilidad de enseñar yoga",
+      "ideaCentral": "Profesor es ejemplo ético, responsable por integridad personal.",
+      "explicacion": [
+        "Profesor es modelo estudiantes.",
+        "Pautas éticas generales, no reglas rígidas.",
+        "Adaptarse contexto único de cada situación.",
+        "Yamas: Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha.",
+        "Niyamas: Saucha, Tapas, Svadhyaya, Ishvara Pranidhana."
+      ],
+      "claves": [
+        "Ética = responsabilidad con estudiantes-maestros-si mismo",
+        "Glorificar Shri: afirmación vida, belleza, propiedad",
+        "Integridad personal = fundamento enseñanza"
+      ],
+      "conceptos": [
+        {
+          "termino": "Yama",
+          "definicion": "Restricción conducta en relación social."
+        },
+        {
+          "termino": "Ahimsa",
+          "definicion": "No-violencia, amabilidad cariñosa."
+        },
+        {
+          "termino": "Satya",
+          "definicion": "Verdad, integridad, autenticidad."
+        },
+        {
+          "termino": "Asteya",
+          "definicion": "No-robo, no-envidia, respeto propiedad ajena."
+        },
+        {
+          "termino": "Brahmacharya",
+          "definicion": "Conducta ética, moderación sexual, castidad."
+        },
+        {
+          "termino": "Aparigraha",
+          "definicion": "No-apego, sin codicia, sin avaricia."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Cultiva Ahimsa: enseña con compasión sin fuerza.",
+          "Cultiva Satya: honesto con estudiantes, admite límites.",
+          "Cultiva Asteya: no robes crédito, tiempo, dinero.",
+          "Cultiva Brahmacharya: relaciones éticas, sin manipulación.",
+          "Cultiva Aparigraha: enseña sin ambición codicia."
+        ],
+        "comoSeUsa": "Valores éticos guían enseñanza. Estudiantes aprenden por ejemplo, no solo palabras."
+      },
+      "erroresComunes": [
+        "Abusar poder/autoridad profesor.",
+        "Relaciones inapropiadas con estudiantes.",
+        "Exagerar conocimiento, crear falsa imagen.",
+        "Enseñar sin humildad, reconocer limitaciones."
+      ],
+      "ayudaMemoria": "YASABYA: Yama - Ahimsa, Satya, Asteya, Brahmacharya, Aparigraha.",
+      "microRutina": {
+        "duracionMin": 3,
+        "pasos": [
+          "Antes clase: reflexiona Ahimsa (enseñar sin daño).",
+          "Verifica Satya (honestidad en límites personales).",
+          "Afirma Aparigraha (enseñanza sin ambición).",
+          "Abre clase desde integridad personal.",
+          "Cierra honrando responsabilidad ética."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es responsabilidad principal profesor yoga?",
+          "opciones": [
+            "Ganar dinero",
+            "Ser ejemplo ético",
+            "Enseñar asanas complicadas",
+            "Crecer reputación"
+          ],
+          "explicacion": "Profesor es modelo para estudiantes en valores.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Yamas son reglas rígidas que se aplican igual a todos.",
+          "explicacion": "Pautas generales adaptadas a contexto único cada situación.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué significa Ahimsa en enseñanza yoga?",
+          "respuesta": "Amabilidad cariñosa, no-violencia, enseñar sin fuerza.",
+          "explicacion": "Respeta límites estudiantes, práctica con amor, sin compulsión."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo Aparigraha guía decisiones profesor?",
+          "respuesta": "Enseña sin codicia, sin ambición por poder-dinero-estatus.",
+          "explicacion": "Integridad significa servir estudiantes, no auto-engrandecimiento."
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "chapter": 6,
+      "title": "Cómo Secuenciar",
+      "ideaCentral": "Orden clase: simple→compleja, calentamiento→pico→descanso.",
+      "explicacion": [
+        "Siempre progresar fácil a difícil, menos a más.",
+        "Meditación-calentamiento inicio.",
+        "Aperturas cadera-hombro seguras antes pico.",
+        "Pico: máxima fuerza-flexibilidad-resistencia.",
+        "Final: posturas calmantes, Savasana relajación."
+      ],
+      "claves": [
+        "Estructura = preparación segura antes pico intenso",
+        "Modelo general: meditación → calentamiento → posturas pie → pico → descanso",
+        "Cada clase comienza calma, termina calma"
+      ],
+      "conceptos": [
+        {
+          "termino": "Secuencia",
+          "definicion": "Orden lógico posturas desde fácil a difícil."
+        },
+        {
+          "termino": "Clímax",
+          "definicion": "Punto pico clase con posturas máxima demanda."
+        },
+        {
+          "termino": "Savasana",
+          "definicion": "Postura cadáver; relajación final integración."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Inicia meditación-respiración (2-5 min).",
+          "Calentamiento: estiramientos suaves (5-10 min).",
+          "Adho Mukha Svanasana, Surya Namaskar (5-10 min).",
+          "Posturas pie progresivamente (10-15 min).",
+          "Aperturas cadera básicas (10 min).",
+          "Equilibrios brazos (5 min).",
+          "Abdominales (5 min).",
+          "Extensiones atrás (10 min).",
+          "Inversiones (5-10 min).",
+          "Torsiones-flexiones adelante (10 min).",
+          "Meditación (5 min).",
+          "Savasana (5-10 min)."
+        ],
+        "comoSeUsa": "Modelo general es plantilla flexible. Elige posturas según tema, nivel, objetivo clase."
+      },
+      "erroresComunes": [
+        "Saltarse calentamiento (causa lesión).",
+        "Ir directamente posturas difíciles.",
+        "Pico sin preparación segura.",
+        "Finalizar sin Savasana (pierde integración)."
+      ],
+      "ayudaMemoria": "CAAPETIS: Centrado (meditación), Adho-Surya, Aperturas, Pico, Extensiones, Torsiones, Inversiones, Savasana.",
+      "microRutina": {
+        "duracionMin": 20,
+        "pasos": [
+          "Meditación (3 min).",
+          "Calentamiento (3 min).",
+          "Surya Namaskar x 3 (5 min).",
+          "Posturas pie básicas (3 min).",
+          "Extensiones atrás (2 min).",
+          "Inversión (1 min).",
+          "Flexión adelante (2 min).",
+          "Savasana (2 min)."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Cuál es primer paso clase yoga?",
+          "opciones": [
+            "Posturas de pie",
+            "Inversiones",
+            "Meditación-respiración",
+            "Extensiones atrás"
+          ],
+          "explicacion": "Centra mente-cuerpo antes práctica.",
+          "correcta": 2
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Savasana es opcional al final clase.",
+          "explicacion": "Savasana integra beneficios; muy importante parte.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Cuál es estructura modelo general clase?",
+          "respuesta": "Meditación → calentamiento → Adho-Surya → pie → aperturas → pico → inversiones → torsiones → meditación → Savasana.",
+          "explicacion": "Modelo es plantilla flexible adaptable a nivel-objetivo."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Por qué progresión fácil-difícil en secuencia?",
+          "respuesta": "Prepara cuerpo seguramente, evita lesión, amplía capacidad gradual.",
+          "explicacion": "Clímax sin preparación causa strain físico-energético."
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "chapter": 6,
+      "title": "Los Fundamentos de la Práctica",
+      "ideaCentral": "Lugar, tiempo, regularidad crean ambiente óptimo transformación.",
+      "explicacion": [
+        "Lugar: silencioso, limpio, ordenado, luz-aire natural.",
+        "Mat no demasiado grueso (reduce equilibrio).",
+        "Temperatura cálida para descanso sin enfriamiento.",
+        "Tiempo: regularidad más importante que hora específica.",
+        "Practica diaria con descansos regulares (1-2 semana)."
+      ],
+      "claves": [
+        "Consistencia > perfección (mejor diario imperfecto que perfecto ocasional)",
+        "Ambiente limpio-cálido-tranquilo esencial",
+        "Intención-enfoque determinan beneficio práctica"
+      ],
+      "conceptos": [
+        {
+          "termino": "Espacio práctica",
+          "definicion": "Lugar silencioso, limpio, ordenado, cálido, aireado."
+        },
+        {
+          "termino": "Regularidad",
+          "definicion": "Práctica consistente más importante que hora específica."
+        },
+        {
+          "termino": "Descanso",
+          "definicion": "1-2 días semana, 2-3 días mes (menstruación-enfermedad)."
+        }
+      ],
+      "practica": {
+        "queHacer": [
+          "Elige espacio limpio, ordenado, tranquilo.",
+          "Mat delgada, no gruesa.",
+          "Calienta ambiente (no frío durante Savasana).",
+          "Practica cuando puedas diariamente (mañana-noche).",
+          "Mejor consistencia diaria que perfección ocasional.",
+          "Descansa 1-2 días semana regularmente.",
+          "Descansa 2-3 días mes si menstruación-enfermedad."
+        ],
+        "comoSeUsa": "Fundamentos crean base sostenible. Sin ambiente-regularidad, práctica colapsa."
+      },
+      "erroresComunes": [
+        "Abandonar práctica si no puede a hora fija.",
+        "Practicar en ambiente desordenado-frío.",
+        "Mat muy grueso (pierde sensibilidad equilibrio).",
+        "No permitir descansos necesarios (causa agotamiento)."
+      ],
+      "ayudaMemoria": "LIMPIO-REGULAR: Limpio-Iluminado-Medio cálido-Tranquilo, Oración antes, Consistencia-Regular-Especial (descansos).",
+      "microRutina": {
+        "duracionMin": 2,
+        "pasos": [
+          "Prepara espacio: barrer-limpiar.",
+          "Verifica temperatura cálida.",
+          "Coloca mat delgada.",
+          "Invoca gracia divina (2 min silencio).",
+          "Practica breve (5-10 min cualquier asana).",
+          "Vuelve mañana."
+        ]
+      },
+      "preguntas": [
+        {
+          "tipo": "multiple",
+          "nivel": "bajo",
+          "pregunta": "¿Qué es más importante para práctica consistente?",
+          "opciones": [
+            "Practicar a hora exacta cada día",
+            "Regularidad consistente, no hora específica",
+            "Practicar solo mañanas",
+            "Practicar solo noches"
+          ],
+          "explicacion": "Muchos abandonan si no pueden hora exacta; diario es clave.",
+          "correcta": 1
+        },
+        {
+          "tipo": "vf",
+          "nivel": "medio",
+          "pregunta": "Mat grueso es mejor para estabilidad.",
+          "explicacion": "Mat grueso reduce equilibrio y sensibilidad.",
+          "correcta": false
+        },
+        {
+          "tipo": "corta",
+          "nivel": "medio",
+          "pregunta": "¿Qué descansos se recomiendan en práctica?",
+          "respuesta": "1-2 días semana, 2-3 días mes (menstruación-enfermedad).",
+          "explicacion": "Descanso es parte integración-renovación."
+        },
+        {
+          "tipo": "corta",
+          "nivel": "alto",
+          "pregunta": "¿Cómo ambiente físico afecta práctica espiritual?",
+          "respuesta": "Lugar limpio-ordenado-cálido permite mente tranquila, abriéndose gracia.",
+          "explicacion": "Ambiente externo refleja-facilita estado interior requerido meditación."
+        }
+      ]
+    }
+  ]
+}
